@@ -1,4 +1,3 @@
-# Initial Domain Research
 The following findings are excerpts from my initial domain research the Concept Proposal report
 
 ## What are soft skills?
