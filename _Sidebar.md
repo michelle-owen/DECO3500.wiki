@@ -9,6 +9,7 @@
 ## Jessica
 * [Overview](https://github.com/michelle-owen/DECO3500/wiki/Jessica-Summary)
 * [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Supporting-Research)
+* [Design Progression](https://github.com/michelle-owen/DECO3500/wiki/Design-Progression)
 
 ## Lorraine
 
