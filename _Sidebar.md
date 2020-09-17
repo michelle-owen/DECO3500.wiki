@@ -14,6 +14,7 @@
 
 ## Lorraine
 * [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Supporting-Research)
+* [Initial Design](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Initial-Design)
 
 ## Maria
 
