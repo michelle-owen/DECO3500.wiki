@@ -7,7 +7,9 @@
 * [Initial Proposed Design](https://github.com/michelle-owen/DECO3500/wiki/Initial-Proposed-Design)
 
 ## Jessica
-* [Summary test](https://github.com/michelle-owen/DECO3500/wiki/Jessica-Summary)
+* [Overview](https://github.com/michelle-owen/DECO3500/wiki/Jessica-Summary)
+* [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Supporting-Research)
+
 ## Lorraine
 
 ## Maria
