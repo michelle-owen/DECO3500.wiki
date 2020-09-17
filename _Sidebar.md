@@ -5,6 +5,7 @@
 * [Stakeholder Engagement](https://github.com/michelle-owen/DECO3500/wiki/Stakeholder-Engagement)
 * [Comprimising & Co-ordination Research](https://github.com/michelle-owen/DECO3500/wiki/Comprimising-&-Co-ordination-Research)
 * [Initial Proposed Design](https://github.com/michelle-owen/DECO3500/wiki/Initial-Proposed-Design)
+* [Design for Location Framework](https://github.com/michelle-owen/DECO3500/wiki/Design-for-Location-Framework)
 
 ## Jessica
 * [Overview](https://github.com/michelle-owen/DECO3500/wiki/Jessica-Summary)
