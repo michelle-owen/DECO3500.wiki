@@ -22,3 +22,13 @@
   * On site: Deployed in university's teaching rooms
   * Introduced to the participants (not participant-owned)
 
+## Experience Itself
+* **Theme and/or narrative: _The backstory -> styles of work, context for play, non-linear vs linear_**
+  * Creative learning intiative with an aim to encourage STEM students to take control of their soft skill development within teams 
+  * Gamification principles to facilitate an enjoyable and engaging user experience
+  * No detractive academic overtones -> focus to remain purely on the development of team cohesion through active coordination and comprimise 
+  * Dependent on social/ collaborative interaction with the design to achieve team/individual objectives 
+* **Public Face: _The identity of the experience -> visual, written and auditory language (recognisable)_**
+* **Tools: _What is needed to build it, run it, site-owned, participant-owned, introduced coordination, moderation and automation_**
+* **Nodes: _Bits of the puzzle -> individual points of interaction in isolation, each node has a trigger, type/ theme, site, inner trajectory, outcomes, tools, public face, relationships_**
+* **Trajectory: _Sequencing the experience -> how the nodes connect in the broader experience dependencies and flows of interaction and timeline and overview of experience for development and coordination_**
