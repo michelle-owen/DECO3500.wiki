@@ -13,6 +13,7 @@
 * [Design Progression](https://github.com/michelle-owen/DECO3500/wiki/Design-Progression)
 
 ## Lorraine
+* [Design Progression](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Supporting-Research)
 
 ## Maria
 
