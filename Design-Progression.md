@@ -1,0 +1,13 @@
+
+# Design Progression
+This wiki contains documentation of the design progression with most recent developments at the top of the page, and older developments towards the bottom
+
+## Initial Concept Sketches
+
+This first sketch illustrates the differing details of the same game map visible to each player. This highlights the idea that with no single player having all of the provided information, the team must communicate in order to move the player from the start marker to the finish marker with no collisions. 
+
+![Design Sketch 1](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess_mockup_0.png)
+
+This sketch adapts the first concept sketch with each payer now holding a separate clue to resolve a problem. Without communicating and working together, the team cannot resolve the problem. 
+
+![Design Sketch 2](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess_mockup_1.png)
