@@ -17,5 +17,6 @@
 * [Initial Design](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Initial-Design)
 
 ## Maria
+* [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Domain-Research)
 
 ## Eve
