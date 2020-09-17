@@ -5,6 +5,7 @@ This wiki contains documentation of the design progression with most recent deve
 
 ## Low Fidelity Paper Prototypes
 The image below shows all information about the maze, no player will be able to see this image during game play.
+In order to reach the finish marker, players must recommend or discourage moves based on what they can see in their view. They cannot share reasoning for their recommendation or discouragement (a player might discourage because they can see an obstruction in the path, yet another player may simply discourage a move as it leads the team away from the finish goal).
 
 ![Whole game map](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess_low_fid_whole.png)
 
