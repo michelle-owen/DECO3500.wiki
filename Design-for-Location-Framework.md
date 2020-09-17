@@ -29,6 +29,19 @@
   * No detractive academic overtones -> focus to remain purely on the development of team cohesion through active coordination and comprimise 
   * Dependent on social/ collaborative interaction with the design to achieve team/individual objectives 
 * **Public Face: _The identity of the experience -> visual, written and auditory language (recognisable)_**
+  * Minimalist in nature -> recognisable colour palette
+    * Draw inspiration from nostalgic board games
+  * Name: Bilsbro
+  * Logo: tba
+  * Slogan: Life's Building Blocks
 * **Tools: _What is needed to build it, run it, site-owned, participant-owned, introduced coordination, moderation and automation_**
 * **Nodes: _Bits of the puzzle -> individual points of interaction in isolation, each node has a trigger, type/ theme, site, inner trajectory, outcomes, tools, public face, relationships_**
+  * Player (tower): Player with an objective to build the goal tower
+  * Player (facilitator): Player with an objective to facilitate equal/ equitable progress amongst the tower players
+  * Blocks: coloured cubes that can be obtained, taken and moved 
+  * Towers: Current stack of coloured blocks
+  * Goal: Generated stack of coloured blocks that player has an aim to replicate
+  * Actual: Player's current stack of coloured blocks
+  * Centrepiece: Randomly generated coloured block the player can take and add to their tower (can see 4 future centrepieces)
 * **Trajectory: _Sequencing the experience -> how the nodes connect in the broader experience dependencies and flows of interaction and timeline and overview of experience for development and coordination_**
+  * Diagram of relationships to come
