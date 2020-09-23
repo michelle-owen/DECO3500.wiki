@@ -1,0 +1,71 @@
+# Domain Description
+
+(Updating)
+To promote communication skills of international undergraduate students. 
+
+# Academic Studies
+
+## 1. Contextual Language Learning
+
+Contextual vocabulary learning is considered as a promising way of language improvement. Making the learning process in context would be able to fill the gap between schools and society by making the most use of social, mobile technology (Godwin-Jones, 2018). Discovering and Working With Online Texts gives a way to meet particular lexical requirements with recommendation systems. In line with the redundancy principle, the design of corpus should consider avoiding excessive media which would cause distraction or cognitive overload, especially for novice learners. Streaming services bring the possibility of extensive viewing for the English as a foreign language(EFL) area. Subtitles and captions make it much easier for L2 learners to view and understand. Language genres correspond to the nature of the program, which will help formulate summaries from words to expressions. The Perspective of Complexity Theory explains the knowledge of words is subject to expanding from simplicity by enriching and revising the patterns of use—additionally, the importance to combine input and output in context. 
+
+
+## 2. The Metacognitive Listening
+Another relevant theory is giving response to this aspect, which is the metacognitive Listening (Flavell, 2020). In their study, metacognitive listening contains three levels of contents:
+A. self knowledge
+B. task knowledge
+C. strategy knowledge
+
+Self knowledge contains the learning of oneself and others, and task knowledge is about the information and resources they need to undertake a task. The strategies are likely to be effective in achieving goals and undertaking tasks. The theory makes clear what the ‘context’ should contain to achieve massive information transmission as it provides the opportunity for self-regulated learning.
+
+
+# Other published documents
+
+
+# Primary Data
+
+## Interviews till Week 5
+Five participants took part in the interviews with two having just graduated from university in one year, and the remaining three are currently working towards their master's degree.
+
+From the interviews, evidence points out that language skills, especially effective listening and accurate expression, are essential to performance in a collaborative work setting. By comparing the differences between graduates and undergraduates, both of them feel more confident in communicating via in-context practising and interacting with people from multicultural backgrounds. The degree of confidence is dependent on the familiarity of the topic and the individual the IS student is talking with. The IS student would feel more comfortable speaking in English and subsequently performing better when they are communicating with people they feel comfortable around. But ironically, some IS students feel uneasy about getting close with English Speakers because of the language barrier and cultural differences which might pave a way to higher tensions in collaborative work. 
+
+Also, among the five participants, their arrangement in language polishing is related to their future work plans. Overall, graduate students who continue their studies will pay more attention to reading and writing in an academic setting. In contrast, for undergraduates and graduate students who plan to work, they are more concerned about speaking and listening.
+
+![Interview till Week 5](https://i.imgur.com/mRgIjt4.png)
+
+
+# Observations
+Observations and personal interviews have been conducted to identify for more insights about IS concerns.
+
+From the observations of both on-campus and online classes, I have found that the willingness to initiate communication of international STEM students takes on two primary forms. International students overall show more initiative during the offline workshop than in online sessions. To that end, there could be only 3 out of 30 students remaining actively verbal in these situations with other findings below.
+
+![Observe Outcomes till Week 5](https://i.imgur.com/tvotZh6.png)
+
+
+1. grab the word
+2. knew the word
+1. get the meaning of the word
+1. get the special meaning of the word in a particular situation
+
+The interview found that obstacles can be encountered at each step. For example, it would be challenging for an IS student to listen to a word within a high speech rate or a heavy accent. Further, this is one of the main reasons why they all prefer typing than voice chat during online collaboration. However, most of the existing attempts attempt to address step 3. Most participants feel less confident in comprehending the slang or metaphors as these are “they are totally different from what I learned.”
+
+Some participants also point out that effective listening is more significant in group discussions. For group members, it keeps each them on track, and for the leader, it will be an expectation of more trustworthiness for this role. Failing to get meaningful information through listening adds to a negative learning experience for IS students compared to reading. 
+
+### 2. Accurate Expressing
+Another concern about communicating among international students is not possessing the capability to express themselves fully. This results from lacking vocabulary or incorrect use of words. At first glance, it is an issue regarding lexical acquisition, but occasionally it may be a result of the IS’ psychological status such as nervousness and anxiety.  
+
+Some participants admit speaking to a native speaker would contribute towards more anxiety as they are aware of the sense of failure associated with poor communication. Native speakers would be thought of as a ‘professional’ in their first language. The unequal strength will exacerbate this lack of self-confidence and tension, especially when encountering unfamiliar subjects. The adverse emotional reaction is a large contributing factor to why the IS remain silent most of the time during group discussion. This may be seen as perfunctory in collaborative activities.
+
+As some of the international students are in their final year of study, the improvement of English skills is more pressing for job acquisition. And they would feel more confident about what they have experienced or are skilled with. Some of these international students prefer to give more general responses which make them feel less likely to be considered offensive or impolite. Meanwhile, this could also contribute towards a more formal way of communicating rather than learning the casual nuances of English. But still, some participants show interest in learning from native speakers as they give a more conversational way of expressing themselves. Further, if native speakers take the initiative to facilitate a more leisurely atmosphere, the international students would feel less nervous speaking in English.
+
+As a whole, effective listening and expression oneself are considered essential to building high performance in their collaborative communication, something which is especially critical when encountering disagreements and they plan to persuade someone. It requires that they should have the skills to share their ideas fully and make it understandable. Also, they have to listen and get thoughts from others and compare the difference, which makes the topic go deep into subtle differences that are requiring higher comprehension of the language used in context.
+
+And what’s more, participants give great attention to applying the language and how they feel comfortable with the topic they are talking about. They admit they would feel anxiety when not prepared, especially in a working or academic setting. And for those familiar topics or those within their interest, they would be more active in communication and feel more confident. And they also believe that confidence gains through the familiarity of the content they work with. In comparison, some participants are aware of the difference between Academic English and practical English and have experienced Language landing shock in various ways which call for a more real-life related language learning system.
+
+
+# Outcomes of alternative user-focused research methods & activities
+
+
+## TAM
+
+## Card Sorting
