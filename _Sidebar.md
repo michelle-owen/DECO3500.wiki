@@ -16,6 +16,7 @@
 ## Lorraine
 * [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Supporting-Research)
 * [Initial Design](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Initial-Design)
+* [Low-Fidelity Prototype](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype)
 
 ## Maria
 * [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Domain-Research)
