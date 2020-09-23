@@ -5,12 +5,22 @@ To promote communication skills of international undergraduate students.
 
 # Academic Studies
 
-## 1. Contextual Language Learning
+## Existing User Research
+
+The level of communicative competence formation containing linguistic, sociolinguistic, discursive, socio-cultural and social skills of international students is significantly vital for their social and psychological comfort(Rubtsova, 2019). 
+
+In a study, it shows that both student groups are quite positive about language and cultural differences but struggle with comprehension problems and low-quality interactions. Intercultural communication requires interlocutors to establish common grounds between language and cultural variations via meaning negotiation. Intercultural communication is deemed to be more challenging than intracultural communication(God & Zhang, 2018). 
+
+""
+
+## The Process of Negotiating Shared Meanings
+
+## Contextual Language Learning
 
 Contextual vocabulary learning is considered as a promising way of language improvement. Making the learning process in context would be able to fill the gap between schools and society by making the most use of social, mobile technology (Godwin-Jones, 2018). Discovering and Working With Online Texts gives a way to meet particular lexical requirements with recommendation systems. In line with the redundancy principle, the design of corpus should consider avoiding excessive media which would cause distraction or cognitive overload, especially for novice learners. Streaming services bring the possibility of extensive viewing for the English as a foreign language(EFL) area. Subtitles and captions make it much easier for L2 learners to view and understand. Language genres correspond to the nature of the program, which will help formulate summaries from words to expressions. The Perspective of Complexity Theory explains the knowledge of words is subject to expanding from simplicity by enriching and revising the patterns of use—additionally, the importance to combine input and output in context. 
 
 
-## 2. The Metacognitive Listening
+## The Metacognitive Listening
 Another relevant theory is giving response to this aspect, which is the metacognitive Listening (Flavell, 2020). In their study, metacognitive listening contains three levels of contents:
 A. self knowledge
 B. task knowledge
