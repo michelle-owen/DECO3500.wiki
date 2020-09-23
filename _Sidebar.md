@@ -25,7 +25,6 @@
 * [Initial Design Idea](https://github.com/michelle-owen/DECO3500/wiki/Initial-Design-Idea)
 
 ## Eve
-## Eve
 * [Domain Research](https://github.com/michelle-owen/DECO3500/wiki/Domain-Research-ML)
 * [System Requirements](https://github.com/michelle-owen/DECO3500/wiki/System-Requirements-ML)
 * [Designs Thinking Process](https://github.com/michelle-owen/DECO3500/wiki/Designs-Thinking-Process-ML)
