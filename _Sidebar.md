@@ -26,6 +26,7 @@
 * [Stakeholder Interviews](https://github.com/michelle-owen/DECO3500/wiki/Stakeholder-Interviews)
 * [Initial Design Idea](https://github.com/michelle-owen/DECO3500/wiki/Initial-Design-Idea)
 * [Low Fidelity Prototype Iterations](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype-Iterations)
+* [User Tests](https://github.com/michelle-owen/DECO3500/wiki/User-Tests)
 
 ## Eve
 * [Domain Research](https://github.com/michelle-owen/DECO3500/wiki/Domain-Research-ML)
