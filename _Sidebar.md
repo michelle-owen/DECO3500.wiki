@@ -31,5 +31,5 @@
 ## Eve
 * [Domain Research](https://github.com/michelle-owen/DECO3500/wiki/Domain-Research-ML)
 * [System Requirements](https://github.com/michelle-owen/DECO3500/wiki/System-Requirements-ML)
-* [Designs Thinking Process](https://github.com/michelle-owen/DECO3500/wiki/Designs-Thinking-Process-ML)
+* [Design Thinking Process](https://github.com/michelle-owen/DECO3500/wiki/Designs-Thinking-Process-ML)
 * [Prototype Design](https://github.com/michelle-owen/DECO3500/wiki/Designs-Thinking-Process-ML)
