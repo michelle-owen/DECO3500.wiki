@@ -1,7 +1,7 @@
-##Inital Prototype
+## Initial Prototype
 
 
-##First Iteration of Prototype
+## First Iteration of Prototype
 
 
-##Second Iteration of Protoype
+## Second Iteration of Prototype
