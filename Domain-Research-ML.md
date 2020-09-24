@@ -1,17 +1,20 @@
 # Domain Description
 
 (Updating)
-To promote communication skills of international undergraduate students. 
+To promote communication skills of international undergraduate students (tailed for students speaking English as the second language(SSL))
+Some of them choose to study abroad in Australia but face communication problems when they try to get closer into this culture. They could get high marks in IELTS or PTE testing while they lack or to some extend have less confidence in communicating in English, which could cause inefficiency in their academic performance as well as in employability development. This phenomenon is more common in students from countries that have only one dominate language, which is not in the same class of English.
+
+To address this domain, the solution should also take their emotional status into account. The perception of their language level would affect their confidence and interest to practice more or keep on English learning. Some skilled students who feel comfortable to speak English think communication or conversation is a natural thing while some students would take it more seriously as they do not want to 'lose face' when they feel they would screw it up. They would feel nervous which is noticeable by the interlocutor. 
+
+And in another perspective，the expectation for their communication skills quite different between university studies and workplace. In the uni, the teaching staff would be the one who offers help while in the job market, communication skills are being though as one of the most important skills in recruitment. And apparently, international students are thought to be less competitive in communication, which makes it even worse 
 
 # Academic Studies
 
 ## Existing User Research
 
-The level of communicative competence formation containing linguistic, sociolinguistic, discursive, socio-cultural and social skills of international students is significantly vital for their social and psychological comfort(Rubtsova, 2019). 
+For international students, the level of communicative competence formation, which contains linguistic, sociolinguistic, discursive, socio-cultural and social skills, is significantly vital for their social and psychological comfort(Rubtsova, 2019). 
 
 In a study, it shows that both student groups are quite positive about language and cultural differences but struggle with comprehension problems and low-quality interactions. Intercultural communication requires interlocutors to establish common grounds between language and cultural variations via meaning negotiation. Intercultural communication is deemed to be more challenging than intracultural communication(God & Zhang, 2018). 
-
-""
 
 ## The Process of Negotiating Shared Meanings
 
@@ -20,7 +23,7 @@ In a study, it shows that both student groups are quite positive about language 
 Contextual vocabulary learning is considered as a promising way of language improvement. Making the learning process in context would be able to fill the gap between schools and society by making the most use of social, mobile technology (Godwin-Jones, 2018). Discovering and Working With Online Texts gives a way to meet particular lexical requirements with recommendation systems. In line with the redundancy principle, the design of corpus should consider avoiding excessive media which would cause distraction or cognitive overload, especially for novice learners. Streaming services bring the possibility of extensive viewing for the English as a foreign language(EFL) area. Subtitles and captions make it much easier for L2 learners to view and understand. Language genres correspond to the nature of the program, which will help formulate summaries from words to expressions. The Perspective of Complexity Theory explains the knowledge of words is subject to expanding from simplicity by enriching and revising the patterns of use—additionally, the importance to combine input and output in context. 
 
 
-## The Metacognitive Listening
+## Metacognitive Listening
 Another relevant theory is giving response to this aspect, which is the metacognitive Listening (Flavell, 2020). In their study, metacognitive listening contains three levels of contents:
 A. self knowledge
 B. task knowledge
