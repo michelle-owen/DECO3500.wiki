@@ -14,6 +14,7 @@
 * [Overview](https://github.com/michelle-owen/DECO3500/wiki/Jessica-Summary)
 * [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Supporting-Research)
 * [Design Progression](https://github.com/michelle-owen/DECO3500/wiki/Design-Progression)
+* [Low Fidelity Prototyping](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototyping)
 
 ## Lorraine
 * [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Supporting-Research)
