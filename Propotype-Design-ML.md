@@ -17,3 +17,8 @@
 # 1.0 Improved Idea (Week 8)
 
 ![1.0](https://i.imgur.com/VMf2piv.png)
+
+The idea was evolved to develop intercultural communication between international students from different countries.
+They could meet as pairs to attend their interest events and talk about common topics of interest, which make them easier to use English and feel less nervous than to a native speaker.
+
+The system should allow self-define filter which satisfies the needs for different-level SLL students.
