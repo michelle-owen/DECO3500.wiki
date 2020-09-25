@@ -1,2 +1,19 @@
 # 0. Initial Idea (Week 6)
 
+![0.0](https://i.imgur.com/NVGvfeD.png)
+
+## Feedback
+
+1. The timing for improving English Skills for undergraduate students is better to begin in the first two years of uni study as the last year is often hectic to go and cannot allow too much time preparing for basic English improving assistance;
+
+2. The idea requires the system gives quick response to the current recruitments of employers, which is changeable in real life.
+
+3. The assistance could even make STEM students less confident or even more nervous as they may found that they have got a huge distance from the job requirement.
+
+4. Most international show interest in job hunting, while they feel the English capacity should start earlier other than instant assistance.
+
+5.Some of them suggest social events to offer opportunities to get them to practice and expand their social life, enriching their intercultural communication. Because it might be good for two international students speaking different language get together while they have to speak English to get understood by each other, which will cause less pressure in front of native speakers.
+
+# 1.0 Improved Idea (Week 8)
+
+![1.0](https://i.imgur.com/VMf2piv.png)
