@@ -21,4 +21,4 @@
 The idea was evolved to develop intercultural communication between international students from different countries.
 They could meet as pairs to attend their interest events and talk about common topics of interest, which make them easier to use English and feel less nervous than to a native speaker.
 
-The system should allow self-define filter which satisfies the needs for different-level SLL students.
+The system should allow self-define filter which satisfies the needs for different-level SLL students. And the suggested way to start an intercultural conversation is to get to know people near your cultural circle because they in some extend share 'common knowledge' and easier to understand each other. Also, as they attend the local event, which is also presenting the local cultural things, which make them get more and more familiar with the city they stay for studying. And the system should also allow students from every country to hang out as pairs but might have to avoid make two people share the same language into pairs.
