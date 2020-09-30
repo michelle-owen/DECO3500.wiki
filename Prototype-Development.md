@@ -1,4 +1,14 @@
 ## Paper Prototyping
+The paper prototyping design an justification is further explored [here](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype-(Design-Pivot)).
+
+In short, I wanted to evaluate the core interaction flow of Drew and identify if the design could stand as an effective tool for coordinated concept ideation.
+
+The core flow can be seen in the graphic below:
+![Imgur](https://i.imgur.com/YjcrEog.jpg)
+
+## Wireframes
+Before I began developing the digital interface of Drew, I wanted to map out what features and functionality I wanted readily available to the user. Below is an initial sketch which I used to guide my front-end development
+![Imgur](https://i.imgur.com/s5hbLK8.jpg)
 
 ## Digital Interface Development
 The core features and interaction for Drew is, as the name suggests, the ability to draw/ write on a canvas in response to a given prompt. Hence, when I began developing, the first feature to be integrated was the ability to draw. I followed a tutorial (https://codepen.io/positivestudio/pen/pNGoXX) in order to have the drawing functionality working within a web setting. 
