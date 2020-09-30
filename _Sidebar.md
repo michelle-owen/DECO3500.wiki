@@ -9,6 +9,7 @@
 * [Low Fidelity Prototype](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype-Testing-&-Evaluation)
 * [Design Pivot](https://github.com/michelle-owen/DECO3500/wiki/Design-Pivot)
 * [Low Fidelity Prototype (Design Pivot)](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype-(Design-Pivot))
+* [Prototype Development](https://github.com/michelle-owen/DECO3500/wiki/Prototype-Development)
 
 ## Jessica
 * [Overview](https://github.com/michelle-owen/DECO3500/wiki/Jessica-Summary)
