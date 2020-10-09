@@ -20,3 +20,11 @@ Below is the semi-functional front-end build of Drew. Currently, users can only 
 ![Imgur](https://i.imgur.com/Ij9tWnk.png)
 
 In future development, users will have the ability to see the previous (visual-based) prompt, have an inbuilt timer and 'submit' their own prompt. As networking to have instantaneous feedback relating to sending/ receiving prompts is currently out of scope, the users will have to switch devices at the end of each round. The semantics of this interaction will be prototyped when all necessary functionality is fully integrated within Drew
+
+## Save Created Prompt
+I thought it was also crucial to have some mechanism of saving the user's generated prompt. As such, I added an option to 'save' the drawing canvas:
+![Imgur](https://i.imgur.com/ZbpCfyd.png)
+
+## Text Entry
+The next main point of functionality was text entry. Users need to possess the ability to generate a text prompt in response to a visual prompt. Hence, I began developing a very simple text-box based form which returns the input once the user has generated the prompt. There are also 'points to consider' when developing a text prompt which comprise: key stakeholders, problem space and solution approach - all fundamental aspects of pitching in STEM Design-centric courses
+![Imgur](https://i.imgur.com/leioz6p.png)
