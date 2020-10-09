@@ -6,11 +6,12 @@
 * [Comprimising & Co-ordination Research](https://github.com/michelle-owen/DECO3500/wiki/Comprimising-&-Co-ordination-Research)
 * [Initial Proposed Design](https://github.com/michelle-owen/DECO3500/wiki/Initial-Proposed-Design)
 * [Design for Location Framework](https://github.com/michelle-owen/DECO3500/wiki/Design-for-Location-Framework)
-* [Low Fidelity Prototype](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype-Testing-&-Evaluation)
+* [Low Fidelity Prototyping](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype-Testing-&-Evaluation)
 * [Design Pivot](https://github.com/michelle-owen/DECO3500/wiki/Design-Pivot)
-* [Low Fidelity Prototype (Design Pivot)](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype-(Design-Pivot))
+* [Low Fidelity Prototyping (Design Pivot)](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype-(Design-Pivot))
 * [Week 8 Standup](https://github.com/michelle-owen/DECO3500/wiki/Week-8-Standup)
 * [Prototype Development](https://github.com/michelle-owen/DECO3500/wiki/Prototype-Development)
+* [Medium Fidelity Prototyping](https://github.com/michelle-owen/DECO3500/wiki/Medium-Fidelity-Prototyping)
 
 ## Jessica
 * [Overview](https://github.com/michelle-owen/DECO3500/wiki/Jessica-Summary)
