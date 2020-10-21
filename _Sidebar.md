@@ -1,7 +1,7 @@
 # Group Educan
 * [Home](https://github.com/michelle-owen/DECO3500/wiki)
 ## Michelle
-* [Michelle's Documentation](https://github.com/michelle-owen/DECO3500/wiki/Conference-Poster-&-Promotional-Material)
+* [Michelle's Documentation](https://github.com/michelle-owen/DECO3500/wiki/Michelle's-Documentation)
 <details><summary>In-Depth Documentation</summary>
 
 * [Initial Domain Research](https://github.com/michelle-owen/DECO3500/wiki/Initial-Domain-Research)
