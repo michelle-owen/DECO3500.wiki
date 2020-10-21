@@ -1,6 +1,8 @@
 # Group Educan
 * [Home](https://github.com/michelle-owen/DECO3500/wiki)
 ## Michelle
+<details><summary>In-Depth Documentation</summary>
+
 * [Initial Domain Research](https://github.com/michelle-owen/DECO3500/wiki/Initial-Domain-Research)
 * [Stakeholder Engagement](https://github.com/michelle-owen/DECO3500/wiki/Stakeholder-Engagement)
 * [Comprimising & Co-ordination Research](https://github.com/michelle-owen/DECO3500/wiki/Comprimising-&-Co-ordination-Research)
@@ -12,6 +14,7 @@
 * [Week 8 Standup](https://github.com/michelle-owen/DECO3500/wiki/Week-8-Standup)
 * [Prototype Development](https://github.com/michelle-owen/DECO3500/wiki/Prototype-Development)
 * [Medium Fidelity Prototyping](https://github.com/michelle-owen/DECO3500/wiki/Medium-Fidelity-Prototyping)
+</details>
 
 ## Jessica
 * [Overview](https://github.com/michelle-owen/DECO3500/wiki/Jessica-Summary)
