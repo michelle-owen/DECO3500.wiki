@@ -23,9 +23,26 @@ Drew should explain what to do when you get there. However, if you would like a 
 Group Educan conducted extensive research on relevant stakeholders, academic works and pre-existing systems with respect given our collective domain - "developing soft skills for STEM undegraduates through educational design." A problem space relating to STEM graduates' lacking soft skills surfaced when critically analysing this domain. There is an apparent inability for STEM graduates to effectively transition into industry due to a discrepency between professional expectations and the level of proficient soft skills that these graduates possess. 
 
 My individual design direction further explores the problem space mentioned above. Additional research noted that current soft skill development intiatives within tertiary education institutions are largely ineffective due to detractive academic overtones. Conversely, one-off team-building excercises such as ice-breakers also achieve little in terms of proficient and memorable soft skill development. These approaches often result in students dismissing the task at hand as superfluous and cheesy or focusing purely on assessment criteria rather than the fundamental soft skills (communication, collaboration and co-ordination) which are foundational to interpersonal skills such as teamwork.  
+
 ## Solution Approach
+My solution approach has resulted in Drew. Drew aims to stand as a collaborative pitching and concept ideation initiative for IT undergraduates. From research it was identified that preventative approaches prove to be the most effective techniques for soft skill development. In response to this, Drew has an objective to build co-ordination, adaptability and implicit communication capabilities within the initial team-building and concept ideation stages of major design projects. This aims to be achieved through designing for a social and mobile concept that stands to be relevant to design course content and highly collaborative in nature while also promoting a novel and engaging user experience.
+
+### Social
+
+### Mobile
+ 
 
 # Process
+Drew has been developed with a strong conformance to the iterative design process. This has subsequently allowed for critical analysis 
+## Initial Design
+
+## Design Pivot
+
+## Medium Fidelity
+
+## High Fidelity
+
+## Drew
 
 # Task Allocations
 As I worked in a Group, the entire design, development and critical analysis of Drew was left to me. With that said, I would like to thank every member of Educan (Jess, Maria, Lorraine and Eve) for actively participating in Drew's numerous testing and evaluation sessions. My group mates have been integral to shaping the design 
