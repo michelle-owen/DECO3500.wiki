@@ -20,7 +20,7 @@ Drew should explain what to do when you get there. However, if you would like a 
 
 # Summary
 ## Problem Space
-
+Group Educan conducted extensive research on relevant stakeholders, academic works and pre-existing systems with respect given our collective domain - "developing soft skills for STEM undegraduates through educational design."
 ## Solution Approach
 
 # Process
