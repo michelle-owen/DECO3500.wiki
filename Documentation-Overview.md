@@ -25,8 +25,16 @@ Group Educan conducted extensive research on relevant stakeholders, academic wor
 My individual design direction further explores the problem space mentioned above. Additional research noted that current soft skill development intiatives within tertiary education institutions are largely ineffective due to detractive academic overtones. Conversely, one-off team-building excercises such as ice-breakers also achieve little in terms of proficient and memorable soft skill development. These approaches often result in students dismissing the task at hand as superfluous and cheesy or focusing purely on assessment criteria rather than the fundamental soft skills (communication, collaboration and co-ordination) which are foundational to interpersonal skills such as teamwork.  
 
 ## Solution Approach
-My solution approach has resulted in Drew. Drew aims to stand as a collaborative pitching and concept ideation initiative for IT undergraduates. From research it was identified that preventative approaches prove to be the most effective techniques for soft skill development. In response to this, Drew has an objective to build co-ordination, adaptability and implicit communication capabilities within the initial team-building and concept ideation stages of major design projects. This aims to be achieved through designing for a social and mobile concept that stands to be relevant to design course content and highly collaborative in nature while also promoting a novel and engaging user experience.
+My solution approach has resulted in Drew. Drew aims to stand as a collaborative pitching and concept ideation initiative for IT undergraduates. From research it was identified that preventative approaches prove to be the most effective techniques for soft skill development. In response to this, Drew has an objective to build co-ordination, adaptability and implicit communication capabilities at the start of major design projects. This aims to be achieved through designing for a social and mobile concept that stands to be relevant to design course's content and highly collaborative in nature. From testing and respective evaluations it was determined that, in order to promote active retention and demonstration of soft skills, Drew's design should facilitate a novel, engaging and memorable user experience.
 
+It is possible to deconstruct Drew's design decisions in order to better understand the foundations of this solution approach. This deconstruction is listed below:
+
+* Who: Small teams (~4) of IT undergraduate students taking design studio courses
+* What: A web-based application that promotes collaborative and coordinated concept ideation/pitching
+* Where: Within studio classroom contexts (remote or in person)
+* When: Initial concept ideation and team building period of design projects. Engagement period ~ 20 minutes 
+* Why: To promote adaptability and implicit co-ordination and collaboration between the small team through novel and memorable interactive techniques
+* How: Alternating between drawing and writing prompts in response to a given domain. See below figure to see the core interaction flow and ideal use scenario of Drew
 ### Social
 
 ### Mobile
