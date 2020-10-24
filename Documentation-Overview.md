@@ -61,20 +61,19 @@ Below are the main social design principles that Drew aims to promote in additio
 Drew has been developed with a strong conformance to the iterative design process. This has subsequently allowed for critical analysis 
 ## Initial Design
 My initial deisgn stood as a tower building game with an aim to promote team-based co-ordination and adaptability. Evaluations highlighted that the approach I had adopting lacked significant memorability and novelty. 
-![Imgur](https://i.imgur.com/iqPXMif.png)
-![Imgur](https://i.imgur.com/Pi6x8UI.jpg)
+![Imgur](https://i.imgur.com/Ql7r4E4.png)
 
 ## Design Pivot
 I decided to pivot my approach in response to the findings from my initial design's preliminary testing. I wanted to inject memorability and clear application scenarios to the user's course content while maintaining a focus of co-ordination and adaptability. As such, I began ideating for Drew. A co-ordinated pitching initiative for design students.  
-![Imgur](https://i.imgur.com/YjcrEog.jpg)
-![Imgur](https://i.imgur.com/2NJyD77.jpg)
-![Imgur](https://i.imgur.com/1Jzzezl.jpg)
+![Imgur](https://i.imgur.com/v7gXWrO.png)
 After testing a low-fidelity version of my design pivot, I found that the concept proved more engaging and memorable for the users. Alternating between complex ideas and rough drawings added an element of novelty and users seemed more engaged that in the initial design. 
 
 ## Medium Fidelity
 I then added fidelity and incorporated functionality. In response to the design pivot's user evaluations I increased the round durations from 1 minute to 2 minutes and added 'points to consider' 
+![Imgur](https://i.imgur.com/wnBiE08.png)
 
 ## High Fidelity
+![Imgur](https://i.imgur.com/cnCYzgX.png)
 
 ## Drew
 
