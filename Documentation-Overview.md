@@ -43,8 +43,9 @@ It is possible to deconstruct Drew's design decisions in order to better underst
 * When: Initial concept ideation and team building period of design projects. Engagement period ~ 20 minutes 
 * Why: To promote adaptability and implicit co-ordination and collaboration between the small team through novel and memorable interactive techniques
 * How: Alternating between drawing and writing prompts in response to a given domain. See below figure to see the core interaction flow and ideal use scenario of Drew
-### Social
 
+### Social
+Drew has an aim to promote social design principles in his design. With that said, Drew was ideated in response to an instrinsically 
 ### Mobile
  
 
