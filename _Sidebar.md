@@ -18,7 +18,7 @@
 </details>
 
 ## Jessica
-* [Overview](https://github.com/michelle-owen/DECO3500/wiki/Jessica-Summary)
+* [Overview](https://github.com/michelle-owen/DECO3500/wiki/Overview---Jess)
 <details><summary>In-Depth Documentation</summary>
 
 * [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Supporting-Research)
