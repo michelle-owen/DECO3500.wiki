@@ -61,6 +61,6 @@ Drew has been developed with a strong conformance to the iterative design proces
 ## Drew
 
 # Task Allocations
-As I worked in a Group, the entire design, development and critical analysis of Drew was left to me. With that said, I would like to thank every member of Educan (Jess, Maria, Lorraine and Eve) for actively participating in Drew's numerous testing and evaluation sessions. My group mates have been integral to shaping the design 
+As I worked in a Group, the entire design, development and critical analysis of Drew was left to me. With that said, I would still like to thank every member of Group Educan (Jess, Maria, Lorraine and Eve) for actively participating in Drew's numerous testing and evaluation sessions. My group mates have been integral in shaping the design of Drew and ensuring that each major decision has been made with in-depth consideration given to social and mobile principle in addition to the target user's needs, wants and goals.
 
 # References
