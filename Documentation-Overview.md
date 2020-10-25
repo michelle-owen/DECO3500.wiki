@@ -7,24 +7,7 @@
 ## Link
 The link to Drew can be found here: [https://michelle-owen.github.io/](https://michelle-owen.github.io/)
 ## Instructions 
-Drew should explain what to do when you get there. However, if you would like a heads up about how to get the most out of Drew before you follow the link above, a set of instructions have been listed below. Just a note before you start, Drew works best when you have 3 other teammates with you each on their own devices. If you and your friends are ready, read on!
-
-1. When you first get to Drew you should be greeted with the page below. Drew should step you through how things work and what you can do to get the most out of his design. 
-
-2. After Drew has talked you through the basics, you should now see the below screen. Make sure you note the text-based prompt at the top of your screen as this is what you are going to draw on the canvas for 'Prompt 1'. If all your teammates are ready, get drawing - you only have 2 minutes to make your masterpiece. 
-
-3. Once your 2 minutes is up it is time to swap. Drew is currently all about collaboration, co-ordination, communication and, most importantly, teamwork - so that means standing up, moving to your friend's device on your left and admiring their artwork (they really have a flair for abstract art, don't they?)
-
-4. Now you get to write a text-based prompt in response to your friend's visual handywork! Make sure that what you interpret the visual prompt as can stand alone as a text-based pitch. Including key stakeholders, a problem space and a solution response is a must! Again, you only have 2 minutes so get pitching!
-
-5. Time to switch again! But, before you move to your left, make sure that you minimise the Round 1's visual prompt by clicking the eyes. We don't want to give too much away to the next artist!
-
-6. These rotation-based rounds can go on for however many friends you have with you! Just rinse and repeat alternating between drawing and writing and you are golden. Just make sure that you stop one position short of a full rotation - Drew doesn't want you back at your starting position just yet
-
-7. If you have just finished the final writing round, you now get to verbally pitch your idea to your teammates! You all helped make this concept so be confident in your pitch and try to cover the stakeholders, problem space and solution approach!
-
-8. Once everyone has pitched, go back to your own device you can go through the rounds and see the artefacts left by each one of your teammates. Have a discussion and see what concepts are viable for your domains, which could benefit from further research and development and which ones were a little derailed from overly enthusiastic artistic flair! 
-
+All you need to do to start engaging with Drew is follow the link above. If you want to know how to play once you get there, please refer to the promotional materials.
 
 # Summary
 ## Problem Space
