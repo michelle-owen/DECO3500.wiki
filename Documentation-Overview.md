@@ -1,8 +1,10 @@
 # Conference Poster & Promotional Materials
 ## Conference Poster
-![Imgur](https://i.imgur.com/TwTUkjl.png)
+![Imgur](https://i.imgur.com/RRFiyXG.png)
 ## Promotional Material
-![Imgur](https://i.imgur.com/Qnauu7r.png)
+![Imgur](https://i.imgur.com/X3KiTZo.png)
+![Imgur](https://i.imgur.com/yxXsG5A.png)
+![Imgur](https://i.imgur.com/jOc4O8R.png)
 # Link to Prototype
 ## Link
 The link to Drew can be found here: [https://michelle-owen.github.io/](https://michelle-owen.github.io/)
