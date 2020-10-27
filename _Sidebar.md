@@ -16,8 +16,9 @@
 * [Prototype Development](https://github.com/michelle-owen/DECO3500/wiki/Prototype-Development)
 * [Medium Fidelity Prototyping](https://github.com/michelle-owen/DECO3500/wiki/Medium-Fidelity-Prototyping)
 * [Making it Memorable Research - FIX THIS](https://github.com/michelle-owen/DECO3500/wiki/High-Fidelity-Prototyping)
-* [Week 10 Standup - FIX THIS TOO](https://github.com/michelle-owen/DECO3500/wiki/High-Fidelity-Prototyping)
+* [Week 10 Standup](https://github.com/michelle-owen/DECO3500/wiki/Week-10-Standup)
 * [High Fidelity Prototyping](https://github.com/michelle-owen/DECO3500/wiki/High-Fidelity-Prototyping)
+* [Social, Mobile and Scenarios of Use - FIX THIS TOO](https://github.com/michelle-owen/DECO3500/wiki/Week-10-Standup)
 
 </details>
 
