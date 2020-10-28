@@ -32,3 +32,18 @@ To reach the final high-fidelity prototype, user feedback was incorporated to op
 ## Limitations
 In further iterations, it is intended that these features be enhanced to promote an emotional response and make the experience even more memorable. This is important as the idea of the concept is to develop skills that the students are able to refer to and apply in later situations. Additionally, functionality of the design itself will be further developed so that students 'connect' to a game on a network, preventing the possibility that they could accidentally (or intentionally) view another player's view. Finally, it is intended that this concept would provide several different experiences, all centred around the same core aim. These would take the shape of different interactive and collaborative activities housed within the single website. 
 
+## Final Design
+The following images outline the design of the proof-of-concept prototype. 
+
+The Home Page provides a brief description of the purpose of the project and some starting directions for players/team members. The team must assign a different number to each player and each select their corresponding player view from the main menu at the top of the screen. 
+![High Fidelity Home Page](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/high_fid_home.png)
+
+Each player screen shows a different perspective of the game view, as each player can see a different set of obstructions. The player screens are shown in sequence below. The current page is underlined in the top menu bar to indicate which page the user is currently on.
+![High Fidelity Player 1 Page](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/high_fid_p1.png)
+![High Fidelity Player 2 Page](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/high_fid_p2.png)
+![High Fidelity Player 3 Page](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/high_fid_p3.png)
+![High Fidelity Player 4 Page](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/high_fid_p4.png)
+
+The observer view provides a view of the whole game, inclusive of all obstacles. This can be used by either teaching staff (where they can track the teams progress as they move through the maze) or by the team to view the whole map after the have successfully navigated their way through the maze. 
+![High Fidelity Observer Page](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/high_fid_observer.png)
+
