@@ -26,6 +26,7 @@ I started the design process by reviewing the Design for Location Framework, and
 * Aim: The specific aim of this design is to develop communication skills and encourage students to undertake multiple team roles within a single task/ experience. 
 
 * Context of Use (Site): This concept has been designed to be used by undergraduate students in the early stages of team development. Catering for both online and in-person attendees, it is designed to be undertaken with a university class by 2-4 team members. 
+![Context of Use](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/context_of_use1.png)
 
 * Target Audience (people): This design is aimed toward STEM students in undergraduate study programs. Collectively, as a group, we have all designed for the same target audience and under the same problem space or background. 
 
@@ -38,6 +39,8 @@ Having defined the foundational aspects of my design using the Design for Locati
 ### Paper Prototyping
 
 Following this research, a paper prototype was designed that would facilitate both collaboration of a team through communication, as well as varying team roles for each player/team member. This prototype consisted of a series of clipboards, each with a different printed view of a maze. The team was tasked with navigating themselves together through the maze. Each view contained different obstructions, and so each team member was encouraged to communicate when the team moved close to their visible obstruction to prevent the team from failing (moving into an obstacle). This changing perspective would encourage all team members to 'lead' the team at different times, depending on the team's position in the maze. 
+![Whole game map](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/Jess_low_fid_whole.png)
+![Low Fidelity Prototype](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/low_fid_testing_2.png)
 
 User testing of the paper prototype was carried out with users within the target demographic and the result was overall positive. Users found the interaction interesting and engaging and felt a sense of satisfaction upon reaching the end goal together. This process, as well as discussions with tutors in that session, also highlighted that the impact of the design needed to be considered. How would students recall the skills they learnt within this experience and apply them to later use? 
 
