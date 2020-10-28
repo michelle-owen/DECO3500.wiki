@@ -52,6 +52,8 @@ I immediately commenced research into what makes an experience memorable, hoping
 
 The proof-of-concept design is web-based, and utilises GitHub pages to allow it to be accessed from a single URL in any browser connected to the internet. The final design follows a similar concept as the paper prototype, with each team member viewing a different page of the website, thus providing a different perspective of the game board. The design allows players to keep track of the team's position by changing the colour of tiles when they are pressed. This feature limits confusion amongst the team as to their location (as was the case in early testing). The colour scheme was also changed to better meet user expectations, with the start tile now green, the finish tile now red, and all obstacles being a pastel colour. An observer page was also added that provides a view of the entire game map, with all obstacles. This page can be used by either teaching staff during the activity, or the team after the activity to give perspective on the problem they just navigated. 
 
+![High Fidelity Observer Page](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/high_fid_observer.png)
+
 A final round of user testing was conducted on this high-fidelity prototype to inform any last changes to the proof-of-concept design. This raised small bugs that would need to be resolved prior to the exhibition, such as some buttons unable to be clicked on etc. This feedback was only minor and it did not take long to resolve the issues raised.  
 
 ### Limitations
