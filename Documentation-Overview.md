@@ -47,22 +47,23 @@ Drew has been developed with a strong conformance to the iterative design proces
 My initial deisgn stood as a tower building game with an aim to promote team-based co-ordination and adaptability. Evaluations highlighted that the approach I had adopting lacked significant memorability and novelty. 
 ![Imgur](https://i.imgur.com/Ql7r4E4.png)
 
-## Design Pivot
+## Design Pivot & Low Fidelity Prototyping
 I decided to pivot my approach in response to the findings from my initial design's preliminary testing. I wanted to inject memorability and clear application scenarios to the user's course content while maintaining a focus of co-ordination and adaptability. As such, I conducted further target user and academic research. Once I had an understanding of memorability in design and design student's major challenges, I began ideating for Drew. A co-ordinated and peculiar pitching initiative for design students.  
 ![Imgur](https://i.imgur.com/v7gXWrO.png)
 After testing a low-fidelity version of my design pivot, I found that the concept proved more engaging and memorable for the users. Alternating between complex ideas and rough drawings added an element of novelty and users seemed more engaged than in the initial design. 
 
 ## Medium Fidelity
-I then added fidelity and incorporated functionality. In response to the design pivot's user evaluations I increased the round durations from 1 minute to 2 minutes and added 'points to consider' to help guide text-based pitch production. 
+I then added fidelity and incorporated functionality. In response to the design pivot's user evaluations I increased the rounds from 1 minute to 2 minutes and added 'points to consider' to help guide text-based pitch production. 
 ![Imgur](https://i.imgur.com/wnBiE08.png)
-Evaluations suggested that the core interaction flow was disjointed and detracted significantly from the social experience. Users found that only being provided with a few seconds to observe their teammate's work and then be expected to develop a pitch in response to that was not feasible. Further, all users would prefer to be doing the same 'type' of pitching at the same time as this would improve the collaborative experience. 
+Evaluations suggested that the core interaction flow was disjointed and detracted significantly from the social experience. Users found that only being provided with a few seconds to observe their teammate's work and then being expected to develop a pitch in response to a few seconds of exposure time was not reasonable. Further, all users would prefer to be doing the same 'type' of pitching at the same time as this would add to the team-based experience. 
 
 ## High Fidelity
+I carried out an additional small round of paper prototyping to evaluate the flow of Drew if all users were to carry out the same form of of pitching at the same time. This proved to be far more immersive and users were making equal pace. I then implemented this logic into a high fidelity prototype. 
 ![Imgur](https://i.imgur.com/cnCYzgX.png)
+This new interface promoted better cohesion and allowed for user-generated artefacts to be more apparent to the other players. However, there was still lacking consideration given to mobile design principles in addition to niche scenario use cases. 
 
 ## Drew
+User evaluations paired with additional research foregrounded formed the foundations for the final changes to Drew's design. The 'Drew Draw' promotes an additional asynchronous element in which concepts have the opportunity to evolve and start new ideation rounds with new teams. Further, Drew has now incorporated some popups and scrolling features to help users better understand how they can get the most out of his design.
 
 # Task Allocations
 As I worked in a Group, the entire design, development and critical analysis of Drew was left to me. With that said, I would still like to thank every member of Group Educan (Jess, Maria, Lorraine and Eve) for actively participating in Drew's numerous testing and evaluation sessions. My group mates have been integral in shaping the design of Drew and ensuring that each major decision has been made with in-depth consideration given to social and mobile principle in addition to the target user's needs, wants and goals.
-
-# References
