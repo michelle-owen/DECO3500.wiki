@@ -11,11 +11,11 @@ To access the interactive proof-of-concept design, please click [here](https://j
 ## Problem Space
 Group Educan has recognised that there is a lack of development of soft-skills in STEM undergraduate students. Soft skills are considered vital in undergraduates entering the work force, with companies now holding a preference for soft-skills over technical ability. Collectively, group Educan has focused our research and design towards the development of such skills with the aim of better equipping students with the skills they need to excel in industry. 
 
-Narrowing the scope further, communication, as a soft-skill, is recognised to be crucial to both effective collaboration and coordination. These skills collectively contribute to successful team work and thus high communication skills are favoured by employers. User feedback early in the semester also brought to my attention that students often fill a consistent role within their various teams, meaning there is a lack of understanding and experience in differing roles. This becomes problematic in industry when, for example, an individual has consistently lead each of their university teams but is now required to work under someone else. 
+Narrowing the scope further, communication, as a soft-skill, is recognised to be crucial to both effective collaboration and coordination. These skills collectively contribute to successful team work and thus high communication skills are favoured by employers. User feedback early in the semester also brought to my attention that students often fill a consistent role within their various teams, meaning there is a lack of understanding and experience in differing roles. This becomes problematic in industry when, for example, an individual has consistently lead each of their university teams but is now required to work under someone else. See [Further Research](https://github.com/michelle-owen/DECO3500/wiki/Supporting-Research) for more detailed research. 
 
 ## Design Process
 
-Recognising the two core issues discussed above, I have chosen to concentrate on the development of communication skills whilst providing an opportunity for students to experience a variety of team roles.
+Recognising the two core issues discussed above, I have chosen to concentrate on the development of communication skills whilst providing an opportunity for students to experience a variety of team roles. The [Design Progression](https://github.com/michelle-owen/DECO3500/wiki/Design-Progression) wiki provides a flow of design iteration. 
 
 ### Design for Location Framework - Foundations
 
@@ -42,7 +42,7 @@ Following this research, a paper prototype was designed that would facilitate bo
 ![Whole game map](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/Jess_low_fid_whole.png)
 ![Low Fidelity Prototype](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/low_fid_testing_2.png)
 
-User testing of the paper prototype was carried out with users within the target demographic and the result was overall positive. Users found the interaction interesting and engaging and felt a sense of satisfaction upon reaching the end goal together. This process, as well as discussions with tutors in that session, also highlighted that the impact of the design needed to be considered. How would students recall the skills they learnt within this experience and apply them to later use? 
+User testing of the paper prototype was carried out with users within the target demographic and the result was overall positive. Users found the interaction interesting and engaging and felt a sense of satisfaction upon reaching the end goal together. This process, as well as discussions with tutors in that session, also highlighted that the impact of the design needed to be considered. How would students recall the skills they learnt within this experience and apply them to later use? See [Low Fidelity Prototype](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototyping) for more information. 
 
 ### Further Research
 
