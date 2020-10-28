@@ -42,19 +42,20 @@ Significant thought has also been given to Drew's mobile design. Drew aims to up
 * Public/Private: Drew is best suited for use by a private group (small teams taking design courses)
 
 # Process
-Drew has been developed with a strong conformance to the iterative design process. This has subsequently allowed for critical analysis 
+Drew has been developed with a strong conformance to the iterative design process. This has subsequently allowed for the design to be subjected to periodic user evaluations which, in turn, allowed Drew to evolve with respect given to the target user's needs, wants and goals. 
 ## Initial Design
 My initial deisgn stood as a tower building game with an aim to promote team-based co-ordination and adaptability. Evaluations highlighted that the approach I had adopting lacked significant memorability and novelty. 
 ![Imgur](https://i.imgur.com/Ql7r4E4.png)
 
 ## Design Pivot
-I decided to pivot my approach in response to the findings from my initial design's preliminary testing. I wanted to inject memorability and clear application scenarios to the user's course content while maintaining a focus of co-ordination and adaptability. As such, I began ideating for Drew. A co-ordinated pitching initiative for design students.  
+I decided to pivot my approach in response to the findings from my initial design's preliminary testing. I wanted to inject memorability and clear application scenarios to the user's course content while maintaining a focus of co-ordination and adaptability. As such, I conducted further target user and academic research. Once I had an understanding of memorability in design and design student's major challenges, I began ideating for Drew. A co-ordinated and peculiar pitching initiative for design students.  
 ![Imgur](https://i.imgur.com/v7gXWrO.png)
-After testing a low-fidelity version of my design pivot, I found that the concept proved more engaging and memorable for the users. Alternating between complex ideas and rough drawings added an element of novelty and users seemed more engaged that in the initial design. 
+After testing a low-fidelity version of my design pivot, I found that the concept proved more engaging and memorable for the users. Alternating between complex ideas and rough drawings added an element of novelty and users seemed more engaged than in the initial design. 
 
 ## Medium Fidelity
-I then added fidelity and incorporated functionality. In response to the design pivot's user evaluations I increased the round durations from 1 minute to 2 minutes and added 'points to consider' 
+I then added fidelity and incorporated functionality. In response to the design pivot's user evaluations I increased the round durations from 1 minute to 2 minutes and added 'points to consider' to help guide text-based pitch production. 
 ![Imgur](https://i.imgur.com/wnBiE08.png)
+Evaluations suggested that the core interaction flow was disjointed and detracted significantly from the social experience. Users found that only being provided with a few seconds to observe their teammate's work and then be expected to develop a pitch in response to that was not feasible. Further, all users would prefer to be doing the same 'type' of pitching at the same time as this would improve the collaborative experience. 
 
 ## High Fidelity
 ![Imgur](https://i.imgur.com/cnCYzgX.png)
