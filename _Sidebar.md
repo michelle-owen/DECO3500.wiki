@@ -18,7 +18,7 @@
 * [Making it Memorable Research](https://github.com/michelle-owen/DECO3500/wiki/Making-it-Memorable-Research)
 * [Week 10 Standup](https://github.com/michelle-owen/DECO3500/wiki/Week-10-Standup)
 * [High Fidelity Prototyping](https://github.com/michelle-owen/DECO3500/wiki/High-Fidelity-Prototyping)
-* [Social, Mobile and Scenarios of Use - FIX THIS TOO](https://github.com/michelle-owen/DECO3500/wiki/Week-10-Standup)
+* [Social, Mobile and Scenarios of Use](https://github.com/michelle-owen/DECO3500/wiki/Social,-Mobile-and-Scenarios-of-Use)
 
 </details>
 
