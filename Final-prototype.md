@@ -25,3 +25,10 @@ The group as a whole has directed our focus toward STEM students in undergraduat
 Research can be found in the respective research documentation wiki pages. User testing process has been outlined in the user testing wiki. 
 
 
+An iterative design process was adopted, inclusive of multiple rounds of user testing on both low-fidelity paper prototypes and the high-fidelity final proof-of-concept design. See [Low Fidelity Prototype] for details of the (https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototyping) phase and the user testing carried out at this stage. 
+
+To reach the final high-fidelity prototype, user feedback was incorporated to optimise the experience. Early on in development, it was identified that the design had to be memorable for students to refer to the skills that they learnt and apply them later in their degree and in industry. This is proposed to be achieved by introducing exciting elements to the experience, which for the proof-of-concept design, takes the shape of obstacles moving once the team reaches a certain point in the game. User testing showed this elicited excitement in players when it happened and then introduced a whole new problem of navigating the changed obstacles. 
+
+## Limitations
+In further iterations, it is intended that these features be enhanced to promote an emotional response and make the experience even more memorable. This is important as the idea of the concept is to develop skills that the students are able to refer to and apply in later situations. Additionally, functionality of the design itself will be further developed so that students 'connect' to a game on a network, preventing the possibility that they could accidentally (or intentionally) view another player's view. Finally, it is intended that this concept would provide several different experiences, all centred around the same core aim. These would take the shape of different interactive and collaborative activities housed within the single website. 
+
