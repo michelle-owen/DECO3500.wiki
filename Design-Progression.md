@@ -2,6 +2,12 @@
 # Design Progression
 This wiki contains documentation of the design progression with most recent developments at the top of the page, and older developments towards the bottom
 
+## High Fidelity Prototype
+The images below show the final proof-of-concept prototype as a web-based interactive experience. See [High Fidelity Prototype](https://github.com/michelle-owen/DECO3500/wiki/Final-prototype) for further information. 
+
+![High Fidelity Observer Page](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/high_fid_observer.png)
+![High Fidelity Home Page](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/high_fid_home.png)
+
 
 ## Low Fidelity Paper Prototypes
 The image below shows all information about the maze, no player will be able to see this image during game play.
