@@ -5,5 +5,6 @@ The system requirements for my individual design direction aim to actively addre
 * Preventative Approach: Target undergraduates and build soft skills within their learning plans. This aims to mitigate the risk of graduates entering the workforce without developed soft skills. 
 * Relevant: The proposed design should have a clear application to STEM course content. This aims to encourage use from secondary stakeholders (tutors, course coordinators etc) and subsequently provides a two-fold benefit to the users: course-content delivery and soft skill development.
 * Memorable: The experience delivered by the design should leave an impression and be engaging in nature as a means of encouraging retention and successful application of soft skills.
-* Equal Engagement: All users should contribute equality to engagement activites. The design should minimise the risk of a single user taking total control or other users refraining from active interacting with the system
+* Equal Engagement: All users should contribute equality to engagement activites. The design should minimise the risk of a single user taking total control or other users refraining from active interacting with the system.
+
 These 5 main system objectives should be adhered to over the duration of this design project. Further, these requirements should be critically analysed in periodic evaluation activities.
