@@ -2,7 +2,11 @@
 
 ## Conference Poster & Promotional Material 
 
-(link or embed conference poster and promo material here)
+[Promotional Poster](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/Poster.pdf)
+
+[Summary A4 Flyer](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/A4%20Summary%20Flyer.pdf)
+
+[Teacher's Guide](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Jess/Teacher's%20Guide%20Flyer.pdf)
 
 ## Link to prototype - Communi-gate
  
