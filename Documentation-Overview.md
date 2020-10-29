@@ -2,9 +2,15 @@
 ## Conference Poster
 ![Imgur](https://i.imgur.com/RRFiyXG.png)
 ## Promotional Material
+### Drew Draw
 ![Imgur](https://i.imgur.com/X3KiTZo.png)
+### Overview
 ![Imgur](https://i.imgur.com/yxXsG5A.png)
+### How to Play
 ![Imgur](https://i.imgur.com/jOc4O8R.png)
+### Website (containing promotional matierials, startup guide and prototype)
+![Imgur](https://i.imgur.com/yOBaq2w.png)
+
 # Link to Prototype
 ## Link
 The link to Drew can be found here: [https://michelle-owen.github.io/](https://michelle-owen.github.io/)
