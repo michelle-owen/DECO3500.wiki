@@ -35,10 +35,15 @@
 </details>
 
 ## Lorraine
+* [Documentation Summary](https://github.com/michelle-owen/DECO3500/wiki/LH-Documentation-Overview)
+
+<details><summary>In-Depth Documentation</summary>
 * [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Supporting-Research)
 * [Initial Design](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Initial-Design)
 * [Low-Fidelity Prototype](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype)
 * [Design Iterations](https://github.com/michelle-owen/DECO3500/wiki/Design-Iterations)
+* [Wk 10 Standup](https://github.com/michelle-owen/DECO3500/wiki/LH-Wk-10-Standup)
+</details>
 
 ## Maria
 <details><summary>In-Depth Documentation</summary>
