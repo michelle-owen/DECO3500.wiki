@@ -41,6 +41,7 @@
 * [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Supporting-Research)
 * [Initial Design](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Initial-Design)
 * [Low-Fidelity Prototype](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype)
+* [Wk 8 Standup](https://github.com/michelle-owen/DECO3500/wiki/LH-Wk-8-Standup)
 * [Design Iterations](https://github.com/michelle-owen/DECO3500/wiki/Design-Iterations)
 * [Wk 10 Standup](https://github.com/michelle-owen/DECO3500/wiki/LH-Wk-10-Standup)
 </details>
