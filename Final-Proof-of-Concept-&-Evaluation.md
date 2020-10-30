@@ -20,3 +20,9 @@ Overall, I believe Drew was able to achieve his objectives. Periodic user testin
 * Equal Engagement: No one user monopolised interaction time, all team members were able to showcase equal contributions and no one user refused/did not actively participate in interaction periods
 
 ## Future Direction
+If Drew was to continue in design and development there are a few points to consider that would help him better address the requirements above:
+1. Allow for device independence (have pitches sent between devices rather than having users switch devices at the end of every round + facilitates online delivery)
+2. Implement a database to store the 'Drew Draw' so that the final concepts of users be used in a pool for the initial prompts for future users
+3. Add in 'obstacles' or 'restraints' mid pitch through randomly generated 'Drew Directions'. Ie: Inform user 1 that their pitch must now be for the elderly (adds to adaptability and co-ordination skills)
+4. Build in timer so that all users are able to see time remaining
+5. Increase fidelity (add more interactions to drawing panel, allow for new line characters in text-based prompts, consider horizontal scrolling to optimise screen real estate and ease in referring back to previous artefacts )
