@@ -1,4 +1,4 @@
-# Low Fidelity Prototype Testing Session
+# Low Fidelity Prototype
 Before beginning the process of building a functional prototype, it was essential to test whether or not the design concept was effective at facilitating collaborative learning -- specifically, whether or not the concept incites meaningful discussions beyond 'Let's all choose A' and therefore provides students with the opportunity to develop their collaboration and communication skills in a low-stress environment. Thus, a low-fidelity prototype was created for this purpose using a series of trivia/brain teaser questions displayed in a PowerPoint presentation and slips of paper with the letters A, B, C, and D written on them.
 
 ## Trivia/Brain Teaser Questions
@@ -6,11 +6,12 @@ Before beginning the process of building a functional prototype, it was essentia
 |---|---|---|
 |![Question 4](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/DECO3500%201st%20Prototype_4.jpg)|![Question 5](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/DECO3500%201st%20Prototype_5.jpg)|![Question 6](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/DECO3500%201st%20Prototype_6.jpg)|
 
+# Testing Session
 Three STEM students participated in the testing of the prototype; the laptop on which the questions were displayed was positioned between them and each participant was given a set of the 'cards'. In order to submit an answer to the question, each participant handed the card with their chosen answer to me. Once all of the participants had provided an answer, I then checked whether or not they had passed the question. If not, I informed them that "at least one of you had the correct answer"; this response mimicked the extent of the feedback that would be given by the functioning system.
 
 When the participants did not pass a question, I started a two minute timer and prompted them to start discussing the question (at which point I returned the answer cards to the participants). After the discussion, the participants would again submit their answer. If they passed the question, I returned the answer cards and switched to the next PowerPoint slide for the next question.
 
-![During Testing](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine_lowfid.jpg)
+![During Testing](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/Lorraine_lowfid.jpg)
 
 # Results & Evaluation
 Initially, participants were unsure how to begin their discussion after they failed to pass a question. However, after a few more questions requiring discussions, they became more comfortable with offering their answers and justifying their choice. While some of the trivia questions used for the low-fidelity prototype were easy enough to be passed on the first attempt or with a very short discussion, a couple of the questions required more collaboration to reach the correct answer, as the participants weren't sure or had guessed. In the case of these questions, it was evident that the game allowed them to employ their existing communication skills (evident when they each described their thought processes at some point during the game) and collaboration skills (most evident when they were collectively attempting to solve the most difficult question in the prototype).
