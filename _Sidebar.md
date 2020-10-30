@@ -35,7 +35,7 @@
 </details>
 
 ## Lorraine
-* [Documentation Summary](https://github.com/michelle-owen/DECO3500/wiki/LH-Documentation-Overview)
+* [Documentation Overview](https://github.com/michelle-owen/DECO3500/wiki/LH-Documentation-Overview)
 
 <details><summary>In-Depth Documentation</summary>
 * [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Supporting-Research)
