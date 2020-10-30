@@ -41,11 +41,14 @@
 * [Design Iterations](https://github.com/michelle-owen/DECO3500/wiki/Design-Iterations)
 
 ## Maria
+<details><summary>In-Depth Documentation</summary>
+
 * [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Domain-Research)
 * [Stakeholder Interviews](https://github.com/michelle-owen/DECO3500/wiki/Stakeholder-Interviews)
 * [Initial Design Idea](https://github.com/michelle-owen/DECO3500/wiki/Initial-Design-Idea)
 * [Low Fidelity Prototype Iterations](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype-Iterations)
 * [User Tests](https://github.com/michelle-owen/DECO3500/wiki/User-Tests)
+</details>
 
 ## Mengling
 * [Documentation Overview SPYA](https://github.com/michelle-owen/DECO3500/wiki/Documentation-Overview---SPYA)
