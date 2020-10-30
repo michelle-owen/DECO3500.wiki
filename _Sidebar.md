@@ -47,6 +47,7 @@
 * [Stakeholder Interviews](https://github.com/michelle-owen/DECO3500/wiki/Stakeholder-Interviews)
 * [Initial Design Idea](https://github.com/michelle-owen/DECO3500/wiki/Initial-Design-Idea)
 * [Low Fidelity Prototype Iterations](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype-Iterations)
+* [Further Design Iterations](https://github.com/michelle-owen/DECO3500/wiki/Further-Design-Iterations)
 * [User Tests](https://github.com/michelle-owen/DECO3500/wiki/User-Tests)
 </details>
 
