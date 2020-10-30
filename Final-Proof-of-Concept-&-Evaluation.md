@@ -26,4 +26,5 @@ If Drew was to continue in design and development there are a few points to cons
 3. Add in 'obstacles' or 'restraints' mid pitch through randomly generated 'Drew Directions'. Ie: Inform user 1 that their pitch must now be for the elderly (adds to adaptability and co-ordination skills)
 4. Build in timer so that all users are able to see time remaining
 5. Increase fidelity (add more interactions to drawing panel, allow for new line characters in text-based prompts, consider horizontal scrolling to optimise screen real estate and ease in referring back to previous artefacts )
+
 Overall, I am still very happy with how Drew performed. I believe he stood as an effective (and a little whacky) proof of concept prototype that was able to showcase my solution approach - developing co-ordination and adaptability skills for IT undergraduates through adopting a team-based approach for peculiar pitching and concept ideation. Really, it is better if we just Drew it. 
