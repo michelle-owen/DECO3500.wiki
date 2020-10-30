@@ -1,0 +1,5 @@
+# Medium Fidelity
+## First Iteration
+## Second Iteration
+# High Fidelity
+For the high fidelity, the unity project build and run feature in unity was used to allow users to use the phone to interact with the app that simulated the touchscreen on the device. When the app was on the phone, there were challenges with being able to press the keys for the first letter and number to navigate between pages. Continue buttons then had to be used to, navigate the pages. The negotiate and conflicts were made more general. In the future, the scenarios would be specific to the topic. Strategies and tips provided users with information about how they should conduct themselves and when to agree or disagree for the negotiating and dealing with conflict features. The high fidelity was more physical as the box was used as the device and the smartphone acted as the touchscreen to provide interactions that would be a part of the physical device.
