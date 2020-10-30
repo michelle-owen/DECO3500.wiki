@@ -43,6 +43,7 @@
 * [Low-Fidelity Prototype](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype)
 * [Wk 8 Standup](https://github.com/michelle-owen/DECO3500/wiki/LH-Wk-8-Standup)
 * [Design Iterations](https://github.com/michelle-owen/DECO3500/wiki/Design-Iterations)
+* [Medium-Fidelity Prototype](https://github.com/michelle-owen/DECO3500/wiki/LH-Medium-Fidelity-Prototype)
 * [Wk 10 Standup](https://github.com/michelle-owen/DECO3500/wiki/LH-Wk-10-Standup)
 </details>
 
