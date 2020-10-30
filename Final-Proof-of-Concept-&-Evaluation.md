@@ -9,11 +9,14 @@
 ![Imgur](https://i.imgur.com/X2kp7lr.png)
 
 ## Evaluations
-Overall, I believe Drew was able to achieve his objectives. Periodic user testing sessions ensured that the proposed design was aligning with the system requirements throughout Drew's design and development process. This semsester I focused largely on qualitative data collection (interviews, observations, think alouds, conversations etc). This is largely a result of my objectives being more abstract concepts than set quantitative milestones. Below are my final system requirements and how I evaluated Drew's performance against them: 
+Overall, I believe Drew was able to achieve his objectives. Periodic user testing sessions ensured that the proposed design was aligning with the system requirements throughout Drew's design and development process. This semsester I focused largely on qualitative data collection (interviews, observations, think alouds, conversations etc). This is largely a result of my objectives being more abstract concepts than set quantitative milestones. Below are some of my peer's critiques, final system requirements and how I evaluated Drew's performance against them: 
+![Imgur](https://i.imgur.com/gX4H6nD.png)
 
-* Social
-* Mobile
-* Preventative Approach
-* Relevant
+* Social: All users saw clear applications of the social design principles within the co-ordinated concept ideation and eventual pitching 
+* Mobile: Users were able to understand the mobile design principles that Drew upholds. He 
+* Preventative Approach: Users appeared actively engaged and users (undergads) who interacted with the prototype over the span of a few months showcased significant improvements in pitching, 'whacky' concept ideation and overall team cohesion within interaction periods. 
+* Relevant: Multiple users noted (unprompted) how Drew would be a really good activity to kick start their courses' design projects while also getting to know their teammates a bit better. 
 * Memorable
 * Equal Engagement: 
+
+## Future Direction
