@@ -1,10 +1,13 @@
 # Poster
-
+![Main Poster](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/Main%20Poster.png)
 # Promotional Material
+![Summary](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/Summary.png)
 ## Guide to using C.L.U.E
-
+![Usage Guide](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/Usage%20Guide.png)
 # Prototype
-
+![normal view](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/poc%20normal.png)
+![next prompt](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/poc%20next.png)
+![end screen](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/poc%20end.png)
 # Summary
 
 ## Problem Space
@@ -19,13 +22,20 @@ While using a collaborative approach to learning has been found to be effective 
 
 ## Development Process
 ### Low-Fidelity 'Wizard of Oz' Prototype
+![original sketch](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/Lorraine_original_sketch.png)
+![original sketch](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/Lorraine_original_sketch2.png)
 - Did not fully incorporate the collaborative learning approach; students worked individually before being required to collaborate.
 
 ### Medium-Fidelity Prototype
+![mf prototype](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/mf%20prototype.png)
+![qr question](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/qr%20question.png)
+![qr answer](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/qr%20answer.png)
+
 - Rather than being provided with a complete question to be answered individually, each player is only given part of the question and must collaborate with the other students to construct the full question; the same process must be completed to construct the answers.
 - Users were shown a 30-second countdown for each stage of the game - this was found to be too short when not repeated, but the resetting of the timer whenever the team did not complete the question caused the challenge provided by the time restriction to be diminished.
 
 ### High-Fidelity Prototype
+![hf testing](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf%20testing.jpg)
 - Rather than a countdown for each stage, a stopwatch was implemented that keeps track of the total time taken to finish the quiz; this maintained the challenge and competition element of the game.
 
 ## Design Justifications
