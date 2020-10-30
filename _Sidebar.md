@@ -36,8 +36,8 @@
 
 ## Lorraine
 * [Documentation Overview](https://github.com/michelle-owen/DECO3500/wiki/LH-Documentation-Overview)
-
 <details><summary>In-Depth Documentation</summary>
+
 * [Supporting Research](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Supporting-Research)
 * [Initial Design](https://github.com/michelle-owen/DECO3500/wiki/Lorraine:-Initial-Design)
 * [Low-Fidelity Prototype](https://github.com/michelle-owen/DECO3500/wiki/Low-Fidelity-Prototype)
