@@ -13,7 +13,7 @@ Overall, I believe Drew was able to achieve his objectives. Periodic user testin
 ![Imgur](https://i.imgur.com/gX4H6nD.png)
 
 * Social: All users saw clear applications of the social design principles within the co-ordinated concept ideation and eventual pitching 
-* Mobile: Users were able to understand the mobile design principles that Drew upholds. He 
+* Mobile: Users were able to understand the mobile design principles that Drew upholds. It was widely understood how his current form (an intended final form) would facilitate context-independent use with the exception of being in a quiet area to aid communication. 
 * Preventative Approach: Users appeared actively engaged and users (undergads) who interacted with the prototype over the span of a few months showcased significant improvements in pitching, 'whacky' concept ideation and overall team cohesion within interaction periods. 
 * Relevant: Multiple users noted (unprompted) how Drew would be a really good activity to kick start their courses' design projects while also getting to know their teammates a bit better. 
 * Memorable: Users created some very novel and out there concepts, could be seen laughing at that 'monster I have created' and at the general oddness of Drew's approach to concept ideation. But all users were able to generate (and pitch) a feasible concept that was distinctly different from the initial pitch that the idea evolved from. 
