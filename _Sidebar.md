@@ -45,6 +45,7 @@
 * [Design Iterations](https://github.com/michelle-owen/DECO3500/wiki/Design-Iterations)
 * [Medium-Fidelity Prototype](https://github.com/michelle-owen/DECO3500/wiki/LH-Medium-Fidelity-Prototype)
 * [Wk 10 Standup](https://github.com/michelle-owen/DECO3500/wiki/LH-Wk-10-Standup)
+* [High-Fidelity Prototype Evaluations](https://github.com/michelle-owen/DECO3500/wiki/High-Fidelity-Prototype)
 </details>
 
 ## Maria
