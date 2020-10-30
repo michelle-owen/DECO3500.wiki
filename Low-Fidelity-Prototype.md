@@ -22,3 +22,11 @@ While the prototype proved that this game format does incite collaboration and d
 Most of the feedback given was concerned with the collaborative aspect of the game; specifically, how each of the students answer the questions individually before any active collaboration occurs. Due to this, there is the potential for a group to forgo any discussions and thus not engage in any collaboration during the game.
 
 Additionally, the question of how to deal with differing levels of enthusiasm and engagement was raised; there is a decent chance that within a group of students playing the game, one or more may not exert any effort into attempting the questions and instead rely on others to find the answers for them.
+
+# Changes to be Implemented
+Due to the feedback received after the first round of testing, the original prototype was iterated upon. The changes made are as follows:
+
+## Earlier and More Frequent Collaboration During Gameplay
+A concern raised during the first test of the prototype was that there is the potential for groups to finish the game without any collaboration (if all questions are passed on the first attempt). Therefore, instead of having one question that all users are able to see, each user can only see part of a definition for a term/concept taught in the course. As a result, the students must collaborate from the start in order to work out what the question is.
+
+Additionally, rather than having each student attempt the answer individually, users must collaborate in order to submit the correct answer. Each student is presented with two options that they must choose from; each option is a different part of the answer (if the answer is a word/term, then each option would be a different combination of letters; the options could also be snippets of code, sections of diagrams, etc.). The group must collaborate to identify which combinations are needed to create the answer to the question. Thus, each student must communicate what they have and must contribute to the answering of the question.
