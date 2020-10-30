@@ -55,6 +55,7 @@
 * [Further Design Iterations](https://github.com/michelle-owen/DECO3500/wiki/Further-Design-Iterations)
 * [User Tests](https://github.com/michelle-owen/DECO3500/wiki/User-Tests)
 * [Concept System Requirements](https://github.com/michelle-owen/DECO3500/wiki/Concept-System-Requirements)
+* [Additional Research](https://github.com/michelle-owen/DECO3500/wiki/Additional-Research)
 </details>
 
 ## Mengling
