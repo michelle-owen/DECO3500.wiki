@@ -11,4 +11,6 @@ Feedback from tutors and users have resulted in numerous changes to the prototyp
 <img src="https://imgur.com/ek9MsD7.jpg" width="450" height="350">
 
 ## Second Iteration of Prototype
+Changes to this iteration were based on feedback gathered from Science Students. The numbers on the dials were confusing as there were options that did not provide any functionality, due to previous changes. The original intention for the topics, negotiate, conflict and feedback features were to provide six options they can choose from; however, this has been changed as they are now randomly selected. The unnecessary numbers were then removed. Numbers were also added to the features to allow users to see and understand what path or order of features they should do to learn and develop communication skills.
+
 <img src="https://imgur.com/5dmkifS.jpg" width="450" height="350">
