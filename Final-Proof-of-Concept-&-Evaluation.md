@@ -16,7 +16,7 @@ Overall, I believe Drew was able to achieve his objectives. Periodic user testin
 * Mobile: Users were able to understand the mobile design principles that Drew upholds. He 
 * Preventative Approach: Users appeared actively engaged and users (undergads) who interacted with the prototype over the span of a few months showcased significant improvements in pitching, 'whacky' concept ideation and overall team cohesion within interaction periods. 
 * Relevant: Multiple users noted (unprompted) how Drew would be a really good activity to kick start their courses' design projects while also getting to know their teammates a bit better. 
-* Memorable
-* Equal Engagement: 
+* Memorable: Users created some very novel and out there concepts, could be seen laughing at that 'monster I have created' and at the general oddness of Drew's approach to concept ideation. But all users were able to generate (and pitch) a feasible concept that was distinctly different from the initial pitch that the idea evolved from. 
+* Equal Engagement: No one user monopolised interaction time, all team members were able to showcase equal contributions and no one user refused/did not actively participate in interaction periods
 
 ## Future Direction
