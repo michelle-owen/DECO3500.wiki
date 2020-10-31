@@ -1,0 +1,11 @@
+# Script
+* The primary and secondary research identified communication as a skill STEM student are lacking because they weren’t developing and practicing their ability to communicate effectively with others continuously within their courses, which is vital for success in the workplace. 
+* Teamwork with a client and rotating roles were identified as a way to allow all students to develop this soft skill. Student’s, however, still struggled with negotiating and dealing with conflict when interacting with the client.
+* The idea, therefore, will focus on continuously developing skills to present, negotiate, deal with conflict and accept feedback from a client by providing strategies, techniques and scenarios for them to practice. 
+* Two or more users will interact mainly with the physical device. Each user is assigned a random role, a leader, team member or client. The leader is the presenter and the team members will help and aid them when communicating with the client. The client will be the one who decides what features or parts of the prototype they will be doing next and have additional information and constraints to provide opportunities for the other students to practice their communication skills. 
+* Users will interact with the touch screen to view and select information and dials on the device that you turn to choose options within features.
+* The prototype has five features:
+  * Topic feature: The leader will be given a random topic depending on the level they have chosen. Then they are then given a random presentation method they must use, for example, a visual aid. 
+  * Record Feature: Verbal communication will be recorded and able to be played on the mobile app.
+  * Negotiate, Conflict and Feedback Feature: Users will be given a generic scenario to negotiate or deal with conflict. The harder the level, the more in-depth and complex the scenario is. For the negotiate feature the leader, team members and client will be given information about what their goals are, what they want and what they are prepared to accept. The client will also be given constraints about when to disagree or accept. 
+* Changes to the prototype were based on the feedback and responses from user tests. 
