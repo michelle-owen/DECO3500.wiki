@@ -1,8 +1,10 @@
 
 # Poster
+
 ![poster](https://i.imgur.com/vj2gnDO.png)
 
 # promotional Materials
+
 ![promotional material](https://i.imgur.com/8vmP2VZ.png)
 
 # Link to Prototype
@@ -10,10 +12,12 @@
  [Legend starts from this link: SPYA.](https://moonerr.github.io/SPYA/ )
 
 # Problem Space
+
 ## narrowed-down target group
 International STEM students who speak English as a second language and feels it hard
 
 ## what they do
+
 * They get high marks in language tests while might often be unable to do a small talk.
 * Their reading and writing are much better than speaking.
 * They learn the words by its meanings translated to their mother language and seldom to check the English definition and examples for it.
@@ -21,12 +25,14 @@ International STEM students who speak English as a second language and feels it 
 * They are less likely to use English to make in-depth communication if they don't have to.
 
 ## what they think
+
 * They think vocabulary learning is a long-term process which requires continuous efforts on it. 
 * A large number of them think they are unlikely to be as good as local people at English speaking. 
 * Some of Them think politeness is fundamental in cross-culture communication.
 * They think the meaning of words various in different contexts which make it harder to learn.
 
 ## what they feel
+
 * Some of them feel awkward to make grammar mistakes while speaking.
 * Some of them feel nervous when they have to use English to talk with someone they are not familiar with.
 * Some of them feel frustrated and anxiety when they think they have memorized the word but are unable to think of it while needed or use it properly. 
@@ -39,6 +45,7 @@ International STEM students who speak English as a second language and feels it 
 SPYA is a game that aims to help target groups learning vocabulary more sociable, more effective and more enjoyable.
 
 # its strength
+
 * facilitate to use words in their contexts other than memorizing
 * Learning vocabulary within mixed contexts
 * Share contextual understanding by comparing sentences between players
@@ -83,6 +90,7 @@ International students need a rise of confidence to make them talk more in Engli
 The system will list local activities for international students to attend. The user must attend in a pair containing another student who has another mother language. During online communication, if they don't know the exact world they wanted, they could use google image to search the image for a relative word and choose the image most close to the word and choose the word most close to the word until they find the word they wanted. Also, to avoid social flaws, the urban dictionary was embodied to allows checking its contextual use.
 
 * prototype 
+
 ![22](https://i.imgur.com/8QfEf3h.png)
 
 3. concept after second revised
@@ -96,27 +104,43 @@ Allows international students to learn the nuances between words more easily thu
 The system proved that allows multiplayer to learn a pair of synonyms together by game playing. The game includes several turns and rounds. In a typical game of 4 players, there should be 3 rounds, each round has 4 turns. At first, each player should use a player slot and soon they will get a card of the word. One of them will get a word different from others. Each player should take turns to use the word in their card to make a sentence with the word replaced by a 'beep'. After 4 turns already, the game goes to the first round of voting. The game will end if the spy is voted out or it finishes the third round.
 
 * prototype
-![22](https://i.imgur.com/8QfEf3h.png)
 
+![33](https://i.imgur.com/waNBbFx.png)
+
+4 revised design after user testing
+
+Updated requirements:
+
+* added reaction buttons for players to suspect the current player
+* added images to support understanding the word
+* make it optional for players to set the timer for each turn and whether other players have to be muted
+
+Accessible demo: https://moonerr.github.io/SPYA/ 
 
 # Framework Thinking
 
 ##Foundation
 
 1. Why(motivations, aims &outcomes)
+
 Because memorizing words is often a learning process with tedium. And it causes frustration when the person has learned the words but unable to use them properly, which affects the international students’ confidence to make good communications or build relationships.
+
 In this game, I wanted to give an experience with freshness in a laid-back atmosphere, thus let my participants enjoy the process of learning vocabulary. Also, I would like them to make more friends or make their friends closers during playing. As being one of the international students, I feel if we could apply the innovative interactions to learn vocabulary more effectively and easily, it will benefit a lot to cross-cultural communication. I wish it could become part of the education of Language Learning at UQ thus to benefit all international students.  
+
 Surveys and interviews will help to assess the engagement and enjoyment of this game.
 
 2. Inspiration 
+
 I change the purpose of the concept twice as I found in the first two concepts (they are all tools instead of the game) I missed the point of how the users could be motivated.  Life activities happen randomly, and the designed experience should give a unique experience, not a generous one. I turned to the game-based learning process, which inspired by the latest popular games like Among Us.  
 
 3. Site(where)
+
 On the go (could use typing instead of voice like in some public were talking loudly is forbidden)
  (Uni lodge) as a party game, open it from the website and each player should have their mobile devices that could scan the QR code from the website
 In one’s bedroom need a microphone and an earphone that’s okay
 
 4. People(who)
+
 International students as majority users
 Domestic students mixed in
 ICTE teachers/ tutors expand the Thesaurus at UQ
@@ -124,6 +148,7 @@ Brisbane ESL Group(Meetup)
 Other stuff and leaders at UQ
 
 5. Resources(how)
+
 Physical: a place that allows speaking something out, which not distract the participants 
 Infrastructure: electricity, network, desktop, mobile phone, Microphone, earphone
 Human Skills: English Vocabulary of at least 4000 words, vision, hearing, speaking
@@ -131,14 +156,17 @@ Human Skills: English Vocabulary of at least 4000 words, vision, hearing, speaki
 ## Experience itself
 
 1. Theme 
+
 Role-playing: one spy with several fellows
 target: the fellows have to vote the spy out while the spy was aiming to survive for 3 turns
 SPYA is based on a task theme that finding out the person who has different words from others’. The spy’s word is often very similar to the rest of others’, but it could sometimes be hard to differentiate. The player will use the word they have to speak out the sentence made by this word with the word replaced by a ‘beep’. 
 
 2.Trajectory
+
 Choose the player(get the word card) - Prepare/start the game – making a sentence in a limited time(repeat until all players have finished their turn)-vote-outcomes-win/not-a second round/third round (timeline)
 
 3. Nodes
+
 Trigger: when the player found the current sentence reveals that the current speaking player must be the spy
 Type: reminding others (provide clues)
 Site: when the current player is speaking, and others are muted
@@ -148,24 +176,31 @@ Tools: front-end buttons for ringing, back-end live to string audio effect
 Public face: hear different types of ringing during the current speaking
 Relationship: could be recorded as a piece of evidence to vote
 
-4.Working through nodes:
-for remotely playing
+4.Working through nodes
+
+* for remotely playing
+
 ![working through nodes](https://i.imgur.com/X6jeXCN.png)
-for same-located playing
+
+* for same-located playing
+
 ![2](https://i.imgur.com/d2nCY81.png)
 
-5.Public face:
+5.Public face
+
 Sound effect
 Timer counting
 Process text
 Brand: quirky and for young users
 
 6.Tools
+
 Locating 
 Desktop with internet (bring mobile phone if playing at on place together)
-With Thesaurus
+Thesaurus embodied
 
 # Reflection
+
 It takes me long to confirm the concept mostly because I did not go into a specific aspect of vocabulary learning. Language acquisition is a complex domain with different aspects to explore and always full of challenges. In the stage of empathy at the very beginning, I myself fell into an inexplicable feeling of helplessness; this is because I am also one of the target users. I think this problem is that we not only face this vocabulary learning problem, but also how to speak socially, how to listen effectively, how to analyze the information we receive in an organized manner, and how to understand English culture. Therefore, in the later define phase, I combined these questions to form my problem statement and conceptualized it.
 
 This was found to be very problematic in subsequent tests. The users themselves discovered the problems reflected in the interview, but there are still many problems, which require a third-party perspective to get an updated understanding of this problem. For example, in the first stage, I learned that students buying a computer are nervous when chatting in English, but I didn't realize the source of such nervousness. In the second phase of interviewing some international students with good English proficiency, I found that they feel that communication is a natural occurrence. Communication itself is to ease the atmosphere. If you take this part too seriously, it will worsen the situation.
