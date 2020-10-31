@@ -1,6 +1,29 @@
 # Prototype
 In response to the significant issues revealed by a user's interaction with the medium-fidelity prototype, the next iteration was created using Unity was well as a website (on which each player has their own page). This website was a close representation of what the final product would look like; however, it only displays the questions and answers - the remaining functionality was implemented using Unity to avoid the need to implement networking between devices (as I have no experience with this) while still maintaining approximately the same experience. This allowed the experience to more closely resemble interactions with the final product and thus would allow the findings from a group testing session to be more focussed on specific issues with the interaction rather than on issues with the process of using the prototype.
 
+## Unity Program
+|![start](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20start.png)|![question](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20question.png)|![answer](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20answer.png)|
+|---|---|---|
+|Start Screen|Question Screen|Answer Screen|
+|![correct](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20correct.png)|![incorrect](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20timesup.png)|![end](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20finished.png)|
+|Screen when answer is correct|Screen when 30 seconds have elapsed and team has not answered correctly|End Screen|
+
+## Website (hosted on GitHub Pages)
+|![home](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20site%201.png)|![site question](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20site%202.png)|![site answer](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20site%203.png)|
+|---|---|---|
+|Home Screen (player select)|Question|Answer|
+
+## Core Interaction
+1. Users open the [website](https://lor-rani.github.io/)
+2. Users choose which player to be
+3. Users press 'START' on the Unity application and the button on the site that corresponds to their chosen player number
+4. Users communicate what they are able to see and work collaboratively to construct the question
+5. Then, all users press the 'Next' button on the site to view the answers
+6. Each user must choose one of their two options - when this has been done, users press the letter on the keyboard (of the computer on which the Unity aspect of the prototype is running) that matches their choice.
+7. If the answer is incorrect, they must continue discussing and try again (i.e. repeat step 6)
+8. When the solution is correct (as indicated on the Unity screen, users then press the 'Next Question' button on the website
+9. Steps 4 - 8 are repeated until all questions have been answered, at which point the 'end' screen will be visible.
+
 Two testing sessions were conducted using the prototype - one in-person and one in which participants were distributed. The core interaction flows and experiences of the testing sessions were compared.
 
 # Testing Session 1: Collocated
@@ -13,7 +36,7 @@ Participants of this evaluation were four STEM students (two IT undergraduates, 
 - The non-academic setting was one of the main motivators for the testing session - when students are instructed to do a task in a group during a university class, they are often conscious of the purposes of the task, which may influence the way in which they interact. Due to this, I aimed to determine whether the outcomes of the application (developing skills in communication and collaboration) were achieved even when the students were not paying attention to the purpose of the activity.
 
 ## Evaluation Method
-Participants were given a brief introduction of how the application worked. Then, they were each allocated player numbers, asked to open the website and then select their number. Following this, participants endeavored to complete the quiz.
+Participants were given a brief introduction of how the application worked. Then, they were each allocated player numbers, asked to open the website and then select their number. Following this, participants endeavored to complete the quiz; as the main functionality was not accessible to the evaluation participants, I simulated the experience of submitting an answer by having each user individually show me their phone screen and 'tap' on their choice. Then, after each user had 'submitted' their choice, I told them whether or not they had correctly answered the question.
 
 ## Findings
 - Participants found the application very enjoyable to use and liked the challenge of constructing the questions and answers
