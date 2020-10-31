@@ -38,14 +38,14 @@ International STEM students who speak English as a second language and feels it 
 * Some of them feel nervous when they have to use English to talk with someone they are not familiar with.
 * Some of them feel frustrated and anxiety when they think they have memorized the word but are unable to think of it while needed or use it properly. 
 * They wanted to convey or share their ideas and feelings effectively, but often confused in words choosing.
-* Vocabulary learning is very tedious.
+* Vocabulary learning is very tediouIs.
 * They sometimes feel being as an outsider because they are not fully engaged in uni life.
 
 # Solution
 
 SPYA is a game that aims to help target groups learning vocabulary more sociable, more effective and more enjoyable.
 
-# its strength
+# Its strength
 
 * facilitate to use words in their contexts other than memorizing
 * Learning vocabulary within mixed contexts
@@ -54,6 +54,8 @@ SPYA is a game that aims to help target groups learning vocabulary more sociable
 * Understand subtle differences in the meaning of words between people and contexts
 * Make vocabulary acquisition easier by the association with gaming
 * Encourage self-disclosure to reduce social isolation
+* image support to understand the word more effectively
+* thesaurus design considers Consider the distribution of words in metacognition
 
 # how to play it (brief steps)
 
