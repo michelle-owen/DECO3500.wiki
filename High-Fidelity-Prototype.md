@@ -9,7 +9,7 @@ In response to the significant issues revealed by a user's interaction with the 
 |Screen when answer is correct|Screen when 30 seconds have elapsed and team has not answered correctly|End Screen|
 
 ## Website (hosted on GitHub Pages)
-|![home](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20site%201.png)|![site question](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20site%202.png)|![site answer](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20site%203.png)|
+|![home](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20site%201.png)|![site question](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20site%2021.png)|![site answer](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/hf/hf%20site%203.png)|
 |---|---|---|
 |Home Screen (player select)|Question|Answer|
 
