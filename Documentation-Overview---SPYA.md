@@ -57,10 +57,46 @@ SPYA is a game that aims to help target groups learning vocabulary more sociable
 # Design Process
 
 The concept has gone through two iterations with big changes.
-First 
-At the very beginning, the conceptual model was below:
 
-And the sketch was:
+1. The initial concept
+
+* Problem Statement:
+
+International students need a rise of English capability to help them to be more competitive in the local labour market
+
+* High-Level Description of how the system works
+
+The system will list the job recruiting geometrically and provide explanation and professional English learning materials according to the core parts of each job requirements and makes them prepared from the end.
+
+* Sketch 
+![sketch 1](https://i.imgur.com/bVmMD9O.png)
+
+
+2. concept after first revised
+
+* Problem Statement:
+
+International students need a rise of confidence to make them talk more in English.
+
+* High-Level Description of how the system works
+
+The system will list local activities for international students to attend. The user must attend in a pair containing another student who has another mother language. During online communication, if they don't know the exact world they wanted, they could use google image to search the image for a relative word and choose the image most close to the word and choose the word most close to the word until they find the word they wanted. Also, to avoid social flaws, the urban dictionary was embodied to allows checking its contextual use.
+
+* prototype 
+![22](https://i.imgur.com/8QfEf3h.png)
+
+3. concept after second revised
+
+* Problem Statement:
+
+Allows international students to learn the nuances between words more easily thus to build their ability to convey ideas and feels more accurately.
+
+* High-Level Description of how the system works
+
+The system proved that allows multiplayer to learn a pair of synonyms together by game playing. The game includes several turns and rounds. In a typical game of 4 players, there should be 3 rounds, each round has 4 turns. At first, each player should use a player slot and soon they will get a card of the word. One of them will get a word different from others. Each player should take turns to use the word in their card to make a sentence with the word replaced by a 'beep'. After 4 turns already, the game goes to the first round of voting. The game will end if the spy is voted out or it finishes the third round.
+
+* prototype
+![22](https://i.imgur.com/8QfEf3h.png)
 
 
 # Framework Thinking
