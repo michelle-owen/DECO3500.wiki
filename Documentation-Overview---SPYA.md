@@ -38,7 +38,7 @@ International STEM students who speak English as a second language and feels it 
 * Some of them feel nervous when they have to use English to talk with someone they are not familiar with.
 * Some of them feel frustrated and anxiety when they think they have memorized the word but are unable to think of it while needed or use it properly. 
 * They wanted to convey or share their ideas and feelings effectively, but often confused in words choosing.
-* Vocabulary learning is very tediouIs.
+* Vocabulary learning is very tedious.
 * They sometimes feel being as an outsider because they are not fully engaged in uni life.
 
 # Solution
@@ -109,7 +109,7 @@ Even though the core thing to improve language ability is to use it more often. 
 
 To keep them in pairs with other international students was leaning to facilitate them to use English more with less anxiety. The contexts are the activity they attended together, which should allow ideas sharing in a defined space. But what I missed is that remote technology is not used for people who are remote but still focuses on students here. And if for students in the same area, online communication is just another less stressful supplement to actual communication, which is not necessary to use if it does not have a strong purpose or benefit.
 
-To make it strong purposed is essential to make it unique. Thus I picked one issue, that is the 'accuracy' as being the most core aspect of problem space. At that time, the concept was just taking shape. 
+To make it strong purposed is essential to make it unique. Thus I picked one issue, that is the 'accuracy' as being the most core aspect of problem space. At that time, the concept was taking shape. 
 
 ### 3. concept after second revised
 
