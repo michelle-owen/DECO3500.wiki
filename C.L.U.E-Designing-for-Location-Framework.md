@@ -54,3 +54,6 @@
 - Outcomes: See 'Motivations, Aims & Outcomes' above
 - Tools: See 'Resources' above
 - Public Face: See 'Public Face' above
+
+# Scenario
+![Scenario](https://github.com/michelle-owen/DECO3500/blob/master/Resources/Lorraine/09102000-1.png)
