@@ -23,6 +23,7 @@ International STEM students who speak English as a second language and feels it 
 * They learn the words by its meanings translated to their mother language and seldom to check the English definition and examples for it.
 * They learn vocabulary almost individually and pay more tensions on the quantity.
 * They are less likely to use English to make in-depth communication if they don't have to.
+* Sometimes they would like to avoid using it by staying with people who speak the same language as them.
 
 ## what they think
 
@@ -38,7 +39,7 @@ International STEM students who speak English as a second language and feels it 
 * Some of them feel frustrated and anxiety when they think they have memorized the word but are unable to think of it while needed or use it properly. 
 * They wanted to convey or share their ideas and feelings effectively, but often confused in words choosing.
 * Vocabulary learning is very tedious.
-* They sometimes feel isolated because they are not fully engaged in uni life.
+* They sometimes feel being as an outsider because they are not fully engaged in uni life.
 
 # Solution
 
@@ -69,7 +70,7 @@ The concept has gone through two iterations with big changes.
 
 * Problem Statement:
 
-International students need a rise of English capability to help them to be more competitive in the local labour market
+International students need a rise of English capability to help them to be more competitive in the local labour market.
 
 * High-Level Description of how the system works
 
@@ -78,6 +79,11 @@ The system will list the job recruiting geometrically and provide explanation an
 * Sketch 
 ![sketch 1](https://i.imgur.com/bVmMD9O.png)
 
+* Testing results and justification
+
+The sketch was presented as the demonstration of the concept. Some key feedbacks indicated that the job hunting process often starts in their third year when they have gained enough skills to contribute to the occupation. For the first and second year of undergraduates, they would feel their capabilities are far away from the job requirement and make them anxious. Anf for undergraduates in their third year, they almost think it would be useful for them but doubt to be too templated that prevent them from performing outstandingly. From the feedback of students in other majors, they gave out a message that STEM students tend to be more serious than others. It is good to take things seriously as they are so hard-working, but they might miss the joy of daily talks between different people. It is easy for them to talk professionally, but less active in small talks and hard to be socialized. Also, an important issue that even if they could be hired because of using this app, whether it will help them with communication support in the industry.
+
+All the feedback pointed out that the concept does not take the fact into account that, the professional language training does not make it certain that they would get the job they wanted. Language is evolving along with the society and the industry. General support cannot fit all in one size. So it makes me rethink how to improve the social part to let the users keep the system updated to today as they are affecting interactively. The context of the industry must change to more daily use.
 
 2. concept after first revised
 
@@ -93,15 +99,25 @@ The system will list local activities for international students to attend. The 
 
 ![22](https://i.imgur.com/8QfEf3h.png)
 
+* Testing results & Standup feedback & justification
+
+The application was demonstrated to 3 international students and one ICTE teacher. The feedback revealed the concept could assist them in smoothening the online chatting. Still, sometimes they might be more often to refer new words in their installed dictionary as one word might have various meanings depends on cases. Also, the ICTE teacher at UQ shows concerns about her students back in their motherland because of travel limitation. Also, from the feedback of the standup, it seems that the app is not innovative enough and looks like a chat app instead.
+
+Even though the core thing to improve language ability is to use it more often. The second concept is to move the obstacle on the way to make them feel easier to talk more. It still made me rethink what I wanted to achieve in this concept.
+
+To keep them in pairs with other international students was leaning to facilitate them to use English more with less anxiety. The contexts are the activity they attended together, which should allow ideas sharing in a defined space. But what I missed is that remote technology is not used for people who are remote but still focuses on students here. And if for students in the same area, online communication is just another less stressful supplement to actual communication, which is not necessary to use if it does not have a strong purpose or benefit.
+
+To make it strong purposed is essential to make it unique. Thus I picked one issue, that is the 'accuracy' as being the most core aspect of problem space. At that time, the concept was just taking shape. 
+
 3. concept after second revised
 
 * Problem Statement:
 
-Allows international students to learn the nuances between words more easily thus to build their ability to convey ideas and feels more accurately.
+Allows international students to learn the nuances between words more easily, thus to build their ability to convey ideas and feels more accurately.
 
 * High-Level Description of how the system works
 
-The system proved that allows multiplayer to learn a pair of synonyms together by game playing. The game includes several turns and rounds. In a typical game of 4 players, there should be 3 rounds, each round has 4 turns. At first, each player should use a player slot and soon they will get a card of the word. One of them will get a word different from others. Each player should take turns to use the word in their card to make a sentence with the word replaced by a 'beep'. After 4 turns already, the game goes to the first round of voting. The game will end if the spy is voted out or it finishes the third round.
+The system proved that allows multiplayer to learn a pair of synonyms together by game playing. The game includes several turns and rounds. In a typical game of 4 players, there should be 3 rounds; each round has 4 turns. At first, each player should use a player slot and soon they will get a card of the word. One of them will get a word different from others. Each player should take turns to use the word in their card to make a sentence with the word replaced by a 'beep'. After 4 turns already, the game goes to the first round of voting. The game will end if the spy is voted out or it finishes the third round.
 
 * prototype
 
@@ -137,7 +153,7 @@ I change the purpose of the concept twice as I found in the first two concepts (
 
 On the go (could use typing instead of voice like in some public were talking loudly is forbidden)
  (Uni lodge) as a party game, open it from the website and each player should have their mobile devices that could scan the QR code from the website
-In one’s bedroom need a microphone and an earphone that’s okay
+In one’s bedroom need a microphone and an earphone that’s okay.
 
 4. People(who)
 
@@ -169,7 +185,7 @@ Choose the player(get the word card) - Prepare/start the game – making a sente
 
 Trigger: when the player found the current sentence reveals that the current speaking player must be the spy
 Type: reminding others (provide clues)
-Site: when the current player is speaking, and others are muted
+Site: when the current player is speaking and others are muted.
 Inner trajectory: rest of others who suspect that the current one is the spy, could be tapped multi times
 Outcomes: could be feedback to the spy or become a disruption
 Tools: front-end buttons for ringing, back-end live to string audio effect
@@ -204,6 +220,6 @@ Thesaurus embodied
 It takes me long to confirm the concept mostly because I did not go into a specific aspect of vocabulary learning. Language acquisition is a complex domain with different aspects to explore and always full of challenges. In the stage of empathy at the very beginning, I myself fell into an inexplicable feeling of helplessness; this is because I am also one of the target users. I think this problem is that we not only face this vocabulary learning problem, but also how to speak socially, how to listen effectively, how to analyze the information we receive in an organized manner, and how to understand English culture. Therefore, in the later define phase, I combined these questions to form my problem statement and conceptualized it.
 
 This was found to be very problematic in subsequent tests. The users themselves discovered the problems reflected in the interview, but there are still many problems, which require a third-party perspective to get an updated understanding of this problem. For example, in the first stage, I learned that students buying a computer are nervous when chatting in English, but I didn't realize the source of such nervousness. In the second phase of interviewing some international students with good English proficiency, I found that they feel that communication is a natural occurrence. Communication itself is to ease the atmosphere. If you take this part too seriously, it will worsen the situation.
-This made me rethink whether my ideas are too serious because I take it too seriously by myself. As being a STEM student. I am likely to think logically and take our work much seriously, at least psychologically, which stops me making progress in an unburdened status.
+This made me rethink whether my ideas are too serious because I take it too seriously by myself, as being a STEM student. I am likely to think logically and take our work much seriously, at least psychologically, which stops me making progress in an unburdened status.
 
-Back to methods, I think it takes longer for me to finalize the motivation of my concept. There are so many problems I found in the domain, and I always choose the most important one. It then came to a situation that the technology might not be the best method to make changes happen. I should say there's a lot of space that technology could not solve by itself and that's where the designers are at place. Being unaware of it at first, without a solid foundation, my original idea can be easily overturned. It makes the process even more detoured.
+Back to methods, I think it takes longer for me to finalize the motivation of my concept. There are so many problems I found in the domain, and I always choose the most important one. It then came to a situation that the technology might not be the best method to make changes happen. I should say there's a lot of space that technology could not solve by itself and that's where the designers are at place. Being unaware of it at first, without a solid foundation, my original idea can be easily overturned. It makes the process even more detoured and left little time to polish the design of the concept.
