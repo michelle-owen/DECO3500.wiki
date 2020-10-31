@@ -5,15 +5,15 @@ Back to the communication skill's definition, it is the ability that makes one c
 
 So back to the language learning process, I found many of us pay more attention to the numbers they get through other than how often and easily they use it.
 
-![How many words you know](https://i.imgur.com/iykSdTd.png)
+![How many words you know](https://i.imgur.com/0MV5oco.png)
 
 Remembering words are often an individual learning process. And many students learn the words without referring to its English definition and examples. And it is not easy to keep on as it may cause frustration when they found they remembered the word but unable to use them properly. When they feel unconfident, they will be less alike to motivate themselves. So inspired by the problems found in the vocabulary learning process, there should be a more effective way to facilitate SLL to use them more other than hard memorizing.
 
 Game-based learning has been seen in many existing apps like Baicizhan, Duolingo. They make it a competitive game or divide into small challenges with rewarding of upgrading. They cause anxiety and frustration to finish the task or defeat others. But they are based on remembering the meaning of a word not using it contextually. 
 
-And a large number of SLL use English to Chinese Dictionary to look up word's definition and seldom to check the examples.
+And a large number of SLL use English to Chinese Dictionary to look up word's definition and seldom to check the examples. The problem is many English words with slightly differences are often sharing the same characters in Chinese. Like Comsmopolitic and international could be all translated into '国际的'.
 
-![ee](https://i.imgur.com/0rAE7IN.png)
+![ee](https://i.imgur.com/QeluRPU.png)
 
 Above is a popular dictionary in China. The examples are often placed at the bottom and need scrolling to access which are seldom acted among a large number of Chinese Students.
 
@@ -29,56 +29,65 @@ The system proved that allows multiplayer to learn a pair of synonyms together b
 
 ## System requirements
 
-* locating local activities on google map
-* the activities should be searched by the topic tags or its location
-* match users speaking different mother languages in pairs
-* support google image searching and showing relative words and continue to choose the words to get the image until the user gets the exact word they want
-* contextual use inquiry in the urban dictionary. User types in one word and get to know the meaning and contexts of use of it.
+* locating each player to detect whether they are in the same place
+* thesaurus that contains a large number of synonyms
+* allows at least four players to be at one game
+* allows players to use the microphone to make sentence by using the word they have
+* allows saving the word and gaming for reviewing
 
 ## Sketch
 
-![sketch](https://i.imgur.com/qbKFnp6.png)
+![sketch](https://i.imgur.com/waNBbFx.png)
 
-## Prototype
+## A/B Testing
 
-![22](https://i.imgur.com/8QfEf3h.png) 
+Test which rule will be most motivative.
+A- the game ends when the spy gets the highest votes
+B- the game ends when everyone made the right vote for the spy
 
-## User Testing
+1- prepare 6 pairs of words covering adj, v. N.
+2- get four students together at one table and play the games for 3 times under Rule A
+3- another 3 times under Rule B
+4- observe the player's emotional status
+4- ask the following questions to get feedback on the concept
+ * Which rule do you prefer? Why?
+ * How does it feel to play the game?
+ * Do you mind to play it with people you don't know?
+ * Will you accept playing it online?
+ * Will it help you to improve your English communication?
 
-1- get the users to go through the workflow of the [Protptype](https://xd.adobe.com/view/97c3c9be-9a73-42c1-9b95-5f9cc15a488b-c290/ )
-
-2- ask the following questions to get feedback on the concept
- * Will it help with confidence building in your English communication?
- * Will you often use this app in daily life?
- * will you recommend this app to your friends?
-
-3- Five participants took part in the tests:
-two international students (from Vietnam and Malay), two graduates (from China), one ICTE teacher 
 
 ## Key findings
 
-1- films are proofed materials to build a common base of experience and facilitate communications.
+1- The four players are more excited than expected during the game, especially when they discovered something in the speaker's sentence.
 
-2- It will make two of them feel a bit easier to talk but generally are not enough to make them step out of their previous group of friends( share the same language)
+2- One of four found it full of fun and felt addicted to playing it as she would always be surprised by the sentence of her roommates.
 
-3- They still feel afraid to cause conflicts when they have different views upon the same plot of the film. And they feel people are various in the interest of life. The engagement depends on the matching between users and activities.
+3- Because the interview happened in one place, they all agreed that the game makes the vocabulary learning an exciting process.
 
-4- One of them admitted that he might not be confident enough to deal with face to face communication and might be likely to escape because of the study load.
+4- Three of them think Rule A is better as they wanted to finish the game soon if they get the answer. One of the students thinks it is good to consider everyone's obtaining in Rule B but might make the others very tired to continue.
 
-5- The ICTE teacher feels the app is not beneficial to students who are not present in Australia.
+5- They think it is good to have the definition beside the word, but some times they still need to google it when they come across words which are not used often.
 
-6- Two undergraduates think it depends on people's level of Oral English and does not know before getting matched.
+6- They also argued that the timer should be more flexible as everyone has its pace to make a sentence, but 30 seconds are good default settings for them, either too long or too short.
 
-7- The urban dictionary sometimes will contain inappropriate words. If the system employs a filter that eliminated those words in the explanations provided in the urban dictionary, it might cause social flaws without awareness. However, if the system often pops up those words, it will cause disgust to the users.
+7- They prefer to play it face to face but do not reject to play it with someone they don't know. But they don't like it to be like an online werewolf game because no one talks when the time is set for discussion actually.
 
-8- Goggle images are useful in imagery Words and some words in particular cultures which are less likely to be interpreted. But some words might be too abstract to get in an image.
+8- The four players used 'beep' to replace the word, which decided by themselves.
+
 
 ## Analyse & reflection
 
-The application was demonstrated to 3 international students and one ICTE teacher. The feedback revealed the concept could assist them in smoothening the online chatting. Still, sometimes they might be more often to refer new words in their installed dictionary as one word might have various meanings depends on cases. Also, the ICTE teacher at UQ shows concerns about her students back in their motherland because of travel limitation. Also, from the feedback of the standup, it seems that the app is not innovative enough and looks like a chat app instead.
+The test shows that the game and task motivates users to use the words thus to practice together. The game built an exciting atmosphere and helped in making them closer to each other. A hilarious thing happened during the test. A voted-out spy in one game got the word 'terrible' and making the sentence of 'my cooking is --'. But others guessed her word was horrible, which is correct. She then realized that her cooking is horrible instead of terrible, which caused a burst of laughter. She is not irritated at all because it is somewhat true.
 
-Even though the core thing to improve language ability is to use it more often. The second concept is to move the obstacle on the way to make them feel easier to talk more. It still made me rethink what I wanted to achieve in this concept.
+Another example was when they got the pair of words 'cute' and 'adorable'. One of the players made the sentence of 'I am --' which cause another burst of laughter. But at that time, everyone should know why others are laughing and why they are or not. So the reactions during the game are quite essential to make it playable and stays as an important reason for their tendency to play it face to face.
 
-To keep them in pairs with other international students was leaning to facilitate them to use English more with less anxiety. The contexts are the activity they attended together, which should allow ideas sharing in a defined space. But what I missed is that remote technology is not used for people who are remote but still focuses on students here. And if for students in the same area, online communication is just another less stressful supplement to actual communication, which is not necessary to use if it does not have a strong purpose or benefit.
+So to improve the experience of the game, followings are updated.
+* added reaction buttons for players to suspect the current player
+* added images to support understanding the word
+* make it optional for players to set the timer for each turn and whether other players have to be muted
 
-To make it strong purposed is essential to make it unique. Thus I picked one issue, that is the 'accuracy' as being the most core aspect of problem space. At that time, the concept was taking shape.
+
+## Prototype
+
+https://moonerr.github.io/SPYA/
