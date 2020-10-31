@@ -21,6 +21,7 @@
 * [High Fidelity Prototyping](https://github.com/michelle-owen/DECO3500/wiki/High-Fidelity-Prototyping)
 * [Social, Mobile and Scenarios of Use](https://github.com/michelle-owen/DECO3500/wiki/Social,-Mobile-and-Scenarios-of-Use)
 * [Final Proof-of-Concept & Evaluation](https://github.com/michelle-owen/DECO3500/wiki/Final-Proof-of-Concept-&-Evaluation)
+* [References](https://github.com/michelle-owen/DECO3500/wiki/References)
 
 </details>
 
