@@ -1,12 +1,26 @@
 # 1. Domain Description
 
-(Updating)
 To promote communication skills of international undergraduate students (tailed for students speaking English as the second language(SSL))
-Some of them choose to study abroad in Australia but face communication problems when they try to get closer into this culture. They could get high marks in IELTS or PTE testing while they lack or to some extend have less confidence in communicating in English, which could cause inefficiency in their academic performance as well as in employability development. This phenomenon is more common in students from countries that have only one dominate language, which is not in the same class of English.
+Some of them choose to study abroad in Australia but face communication problems when they try to get closer into this culture. They could get high marks in IELTS or PTE testing. At the same time, they lack or to some extend have less confidence in communicating in English, which could cause inefficiency in their academic performance as well as in employability development. This phenomenon is more common in students from countries that have only one dominate language, which is not in the same class of English.
 
-To address this issue, the solution should also take their emotional status into account. The perception of their language level would affect their confidence and interest to practice more or keep on English learning. Some skilled students who feel comfortable to speak English think communication or conversation is a natural thing while some students would take it more seriously as they do not want to 'lose face' when they feel they would screw it up. They would feel nervous which is noticeable by the interlocutor. 
+To address this issue, the solution should also take their emotional status into account. The perception of their language level would affect their confidence and interest to practice more or keep on English learning. Some skilled students who feel comfortable to speak English think communication or conversation is a natural thing while some students would take it more seriously as they do not want to 'lose face' when they feel they would screw it up. They would feel nervous, which is noticeable by the interlocutor. 
 
-And in another perspective，the expectation for their communication skills quite different between university studies and workplace. In the uni, the teaching staff would be the one who offers help while in the job market, communication skills are being though as one of the most important skills in recruitment. And apparently, international students are thought to be less competitive in communication, which makes it even worse 
+And in another perspective，the expectation for their communication skills quite different between university studies and workplace. In the uni, the teaching staff would be the one who offers help while in the job market, communication skills are being though as one of the most important skills in recruitment. And apparently, international students are thought to be less competitive in communication, which makes it even worse.
+
+The difficulties they are facing in English communication:
+1. it isn't easy to listen actively for them when
+* interlocutor's speaking rates are too high
+* interlocutor uses slangs
+* interlocutor has a strong accent
+* interlocutor is sharing the idea that requires the knowledge of certain culture to be understood
+
+2. difficult to convey their ideas and feelings accurately when
+* they try to convey something that translated from their own language
+* they have a limited vocabulary
+* they misuse the word in contexts
+* they don't know how to use that word in a proper structure
+
+Being not capable of listening and speaking actives, it has caused a lot of obstacles for many international students to obtain efficient cooperation in group word and establish English-based social relationships. 
 
 # 2. Academic Studies
 
@@ -18,7 +32,7 @@ In a study, it shows that both student groups are quite positive about language 
 
 ## 2.2 The Process of Negotiating Shared Meanings
 
-"In communication research, Clark (1996) develops a perspective emphasising the process of negotiating shared meanings. He sees communication as a joint activity that requires people to coordinate their actions based on common ground, i.e. their mutual knowledge, beliefs and suppositions. People create common ground based on two types of ‘in common’ evidence: one is communal evidence about the cultural community they belong to; the other is personal evidence from direct personal experience with each other. By looking for communal evidence, people try to ‘find’ existing common ground underpinned by community-level similarities such as shared lexicons, cultural facts, norms and ineffable background information. A community insider tends to have an accurate intuitive confidence in their own knowing as well as other insiders’ knowing, which an outsider does not."
+"In communication research, Clark (1996) develops a perspective emphasising the process of negotiating shared meanings. He sees communication as a joint activity that requires people to coordinate their actions based on common ground, i.e. their mutual knowledge, beliefs and suppositions. People create common ground based on two types of ‘in common’ evidence: one is communal evidence about the cultural community they belong to; the other is personal evidence from direct personal experience with each other. By looking for communal evidence, people try to ‘find’ existing common ground underpinned by community-level similarities such as shared lexicons, cultural facts, norms and ineffable background information. A community insider tends to have accurate intuitive confidence in their own knowing as well as other insiders’ knowing, which an outsider does not."
 
 ## 2.3 Contextual Language Learning
 
@@ -27,7 +41,7 @@ Contextual vocabulary learning is considered as a promising way of language impr
 
 ## 2.4 Metacognitive Listening
 Another relevant theory is giving response to this aspect, which is the metacognitive Listening (Flavell, 2020). In their study, metacognitive listening contains three levels of contents:
-A. self knowledge
+A. self-knowledge
 B. task knowledge
 C. strategy knowledge
 
