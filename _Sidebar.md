@@ -72,7 +72,6 @@
 
 <details><summary>In-Depth Documentation</summary>
 
-* [Project Progress](https://github.com/michelle-owen/DECO3500/wiki/Project-Progress)
 * [Domain Research](https://github.com/michelle-owen/DECO3500/wiki/Domain-Research-ML)
 * [System Requirements](https://github.com/michelle-owen/DECO3500/wiki/System-Requirements-ML)
 * [Design Thinking Process](https://github.com/michelle-owen/DECO3500/wiki/Designs-Thinking-Process-ML)
