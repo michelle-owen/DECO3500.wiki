@@ -43,12 +43,19 @@ two international students (from Vietnam and Malay), two graduates (from China),
 ## Key findings
 
 1- films are proofed materials to build a common base of experience and facilitate communications.
+
 2- It will make two of them feel a bit easier to talk but generally are not enough to make them step out of their previous group of friends( share the same language)
+
 3- They still feel afraid to cause conflicts when they have different views upon the same plot of the film. And they feel people are various in the interest of life. The engagement depends on the matching between users and activities.
+
 4- One of them admitted that he might not confident enough to deal with face to face communication and might be likely to escape because of the study load.
+
 5- The ICTE teacher feels the app is not beneficial to students who are not present in Australia.
+
 6- Two undergraduates think it depends on people's level of Oral English and does not know before getting matched.
+
 7- The urban dictionary sometimes will contain inappropriate words. If the system employs a filter that eliminated those words in the explanations provided in the urban dictionary, it might cause social flaws without awareness. However, if the system often pops up those words, it will cause disgust to the users.
+
 8- Goggle images are useful in imagery Words and some words in particular cultures which are less likely to be interpreted. But some words might be too abstract to get in an image.
 
 ## Analyse & reflection
