@@ -1,7 +1,7 @@
 
 # Poster
 
-![poster](https://i.imgur.com/vj2gnDO.png)
+![poster](https://i.imgur.com/6mrEbZN.png)
 
 # promotional Materials
 
