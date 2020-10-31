@@ -24,6 +24,7 @@ In response to the significant issues revealed by a user's interaction with the 
 8. When the solution is correct (as indicated on the Unity screen, users then press the 'Next Question' button on the website
 9. Steps 4 - 8 are repeated until all questions have been answered, at which point the 'end' screen will be visible.
 
+# Evaluations
 Two testing sessions were conducted using the prototype - one in-person and one in which participants were distributed. The core interaction flows and experiences of the testing sessions were compared.
 
 # Testing Session 1: Collocated
