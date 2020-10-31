@@ -66,7 +66,7 @@ SPYA is a game that aims to help target groups learning vocabulary more sociable
 
 The concept has gone through two iterations with big changes.
 
-1. The initial concept
+### 1. The initial concept
 
 * Problem Statement:
 
@@ -85,7 +85,7 @@ The sketch was presented as the demonstration of the concept. Some key feedbacks
 
 All the feedback pointed out that the concept does not take the fact into account that, the professional language training does not make it certain that they would get the job they wanted. Language is evolving along with the society and the industry. General support cannot fit all in one size. So it makes me rethink how to improve the social part to let the users keep the system updated to today as they are affecting interactively. The context of the industry must change to more daily use.
 
-2. concept after first revised
+### 2. concept after first revised
 
 * Problem Statement:
 
@@ -109,7 +109,7 @@ To keep them in pairs with other international students was leaning to facilitat
 
 To make it strong purposed is essential to make it unique. Thus I picked one issue, that is the 'accuracy' as being the most core aspect of problem space. At that time, the concept was just taking shape. 
 
-3. concept after second revised
+### 3. concept after second revised
 
 * Problem Statement:
 
@@ -123,7 +123,7 @@ The system proved that allows multiplayer to learn a pair of synonyms together b
 
 ![33](https://i.imgur.com/waNBbFx.png)
 
-4 revised design after user testing
+### 4 revised design after user testing
 
 Updated requirements:
 
@@ -135,9 +135,9 @@ Accessible demo: https://moonerr.github.io/SPYA/
 
 # Framework Thinking
 
-##Foundation
+## Foundation
 
-1. Why(motivations, aims &outcomes)
+### 1. Why(motivations, aims &outcomes)
 
 Because memorizing words is often a learning process with tedium. And it causes frustration when the person has learned the words but unable to use them properly, which affects the international students’ confidence to make good communications or build relationships.
 
@@ -145,17 +145,17 @@ In this game, I wanted to give an experience with freshness in a laid-back atmos
 
 Surveys and interviews will help to assess the engagement and enjoyment of this game.
 
-2. Inspiration 
+### 2. Inspiration 
 
 I change the purpose of the concept twice as I found in the first two concepts (they are all tools instead of the game) I missed the point of how the users could be motivated.  Life activities happen randomly, and the designed experience should give a unique experience, not a generous one. I turned to the game-based learning process, which inspired by the latest popular games like Among Us.  
 
-3. Site(where)
+### 3. Site(where)
 
 On the go (could use typing instead of voice like in some public were talking loudly is forbidden)
  (Uni lodge) as a party game, open it from the website and each player should have their mobile devices that could scan the QR code from the website
 In one’s bedroom need a microphone and an earphone that’s okay.
 
-4. People(who)
+### 4. People(who)
 
 International students as majority users
 Domestic students mixed in
@@ -163,7 +163,7 @@ ICTE teachers/ tutors expand the Thesaurus at UQ
 Brisbane ESL Group(Meetup)
 Other stuff and leaders at UQ
 
-5. Resources(how)
+### 5. Resources(how)
 
 Physical: a place that allows speaking something out, which not distract the participants 
 Infrastructure: electricity, network, desktop, mobile phone, Microphone, earphone
@@ -171,17 +171,17 @@ Human Skills: English Vocabulary of at least 4000 words, vision, hearing, speaki
 
 ## Experience itself
 
-1. Theme 
+### 1. Theme 
 
 Role-playing: one spy with several fellows
 target: the fellows have to vote the spy out while the spy was aiming to survive for 3 turns
 SPYA is based on a task theme that finding out the person who has different words from others’. The spy’s word is often very similar to the rest of others’, but it could sometimes be hard to differentiate. The player will use the word they have to speak out the sentence made by this word with the word replaced by a ‘beep’. 
 
-2.Trajectory
+### 2.Trajectory
 
 Choose the player(get the word card) - Prepare/start the game – making a sentence in a limited time(repeat until all players have finished their turn)-vote-outcomes-win/not-a second round/third round (timeline)
 
-3. Nodes
+### 3. Nodes
 
 Trigger: when the player found the current sentence reveals that the current speaking player must be the spy
 Type: reminding others (provide clues)
@@ -192,7 +192,7 @@ Tools: front-end buttons for ringing, back-end live to string audio effect
 Public face: hear different types of ringing during the current speaking
 Relationship: could be recorded as a piece of evidence to vote
 
-4.Working through nodes
+### 4.Working through nodes
 
 * for remotely playing
 
@@ -202,16 +202,16 @@ Relationship: could be recorded as a piece of evidence to vote
 
 ![2](https://i.imgur.com/d2nCY81.png)
 
-5.Public face
+### 5.Public face
 
 Sound effect
 Timer counting
 Process text
 Brand: quirky and for young users
 
-6.Tools
+### 6.Tools
 
-Locating 
+Locating each player whether they are close enough
 Desktop with internet (bring mobile phone if playing at on place together)
 Thesaurus embodied
 
