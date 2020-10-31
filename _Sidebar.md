@@ -46,6 +46,7 @@
 * [Medium-Fidelity Prototype](https://github.com/michelle-owen/DECO3500/wiki/LH-Medium-Fidelity-Prototype)
 * [Wk 10 Standup](https://github.com/michelle-owen/DECO3500/wiki/LH-Wk-10-Standup)
 * [High-Fidelity Prototype Evaluations](https://github.com/michelle-owen/DECO3500/wiki/High-Fidelity-Prototype)
+* [Designing for Location Framework](https://github.com/michelle-owen/DECO3500/wiki/C.L.U.E-Designing-for-Location-Framework)
 * [Final Proof-of-Concept Prototype](https://github.com/michelle-owen/DECO3500/wiki/Final-Proof-of-Concept-Prototype)
 </details>
 
