@@ -1,16 +1,31 @@
 ## Back to Empathy
 
-For the target group of users, Engish becomes the obstacles in every aspect of life if they decided to step out of the comfort zone. To be more competitive in labour markets, if they treat it as another form of exams, they might get a good result, but it remained unsolved in Barrier-free communication. They would still feel nervous about coping with small talks no matter it is in the uni or at the workplace.
+The second time of defining the problem is still too broad，because I fell into a misunderstanding that I have to provide what they told me they needed. The local activity could provide a common context for language learning but not motivate them enough to do it socially.
+Back to the communication skill's definition, it is the ability that makes one convey and share their ideas and feels effectively. What they concern most are the outcomes instead of the reasons why. 
 
-The language barrier sometimes made them anxious, and most of them feel they could not obtain a high level of communication in English. If they plan to work or live in an English speaking country, it is unlike to integrate into this society without language capability. 
+So back to the language learning process, I found many of us pay more attention to the numbers they get through other than how often and easily they use it.
+
+![How many words you know](https://i.imgur.com/iykSdTd.png)
+
+Remembering words are often an individual learning process. And many students learn the words without referring to its English definition and examples. And it is not easy to keep on as it may cause frustration when they found they remembered the word but unable to use them properly. When they feel unconfident, they will be less alike to motivate themselves. So inspired by the problems found in the vocabulary learning process, there should be a more effective way to facilitate SLL to use them more other than hard memorizing.
+
+Game-based learning has been seen in many existing apps like Baicizhan, Duolingo. They make it a competitive game or divide into small challenges with rewarding of upgrading. They cause anxiety and frustration to finish the task or defeat others. But they are based on remembering the meaning of a word not using it contextually. 
+
+And a large number of SLL use English to Chinese Dictionary to look up word's definition and seldom to check the examples.
+
+![ee](https://i.imgur.com/0rAE7IN.png)
+
+Above is a popular dictionary in China. The examples are often placed at the bottom and need scrolling to access which are seldom acted among a large number of Chinese Students.
+
+And some previous study shows that Mafia game could be used in English Class to reduce the anxiety of low proficient English learners. Still, they only mentioned it as being the original game it is and not applicable in daily life as players in this game with the purpose to chill. They would be likely to turn to their mother tongue instead of using English, thus lose the opportunity of improving it at any time.
 
 ## Problem Statement
 
-The system will help raise the ability of English communication by promoting social life and support them with image association and context inquiry.
+The system motivates international students to use the words in contexts and learn the nuances between words more easily, thus to build their ability to convey ideas and feels more accurately.
 
 ## How the system will work
 
-The system will list local activities for international students to attend. The user must attend in a pair containing another student who has another mother language. During online communication, if they don't know the exact world they wanted, they could use google image to search the image for a relative word and choose the image most close to the word and choose the word most close to the word until they find the word they wanted. Also, to avoid social flaws, the urban dictionary was embodied to allows checking its contextual use.
+The system proved that allows multiplayer to learn a pair of synonyms together by game playing. The game includes several turns and rounds. In a typical game of 4 players, there should be 3 rounds; each round has 4 turns. At first, each player should use a player slot and soon they will get a card of the word. One of them will get a word different from others. Each player should take turns to use the word in their card to make a sentence with the word replaced by a 'beep'. After 4 turns already, the game goes to the first round of voting. The game will end if the spy is voted out or it finishes the third round.
 
 ## System requirements
 
@@ -48,7 +63,7 @@ two international students (from Vietnam and Malay), two graduates (from China),
 
 3- They still feel afraid to cause conflicts when they have different views upon the same plot of the film. And they feel people are various in the interest of life. The engagement depends on the matching between users and activities.
 
-4- One of them admitted that he might not confident enough to deal with face to face communication and might be likely to escape because of the study load.
+4- One of them admitted that he might not be confident enough to deal with face to face communication and might be likely to escape because of the study load.
 
 5- The ICTE teacher feels the app is not beneficial to students who are not present in Australia.
 
