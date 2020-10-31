@@ -66,7 +66,8 @@ SPYA is a game that aims to help target groups learning vocabulary more sociable
 
 # Design Process
 
-The concept has gone through two iterations with big changes.
+The concept has gone through two iterations with big changes but all based on the initial design opportunity of contextual lexical learning.
+The very first concept based on the context of the workplace, the 1st revised one based on the context of local activities, while the last shaped concept based on the contexts of each player by using the similar words in making sentences.
 
 ### 1. The initial concept
 
