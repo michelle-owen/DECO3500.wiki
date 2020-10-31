@@ -19,7 +19,7 @@ A paper prototype was created using sticky notes as the makeshift touchscreen. T
 <img src="https://imgur.com/cJnSivD.jpg" width="450" height="300">
 
 # Medium Fidelity Prototype
-For the medium-fidelity prototype, instead of using paper, Unity on the laptop was used to create the touchscreen functionality. The dials and microphone were not implemented. The features that were functioning in this prototype was the topic, negotiate and conflict features. How the navigation worked was users had to keep going back to the home page to access the different features and continue using the prototype. Changes made were to the how the users navigated the prototype by allowing them to move from the first topic feature to the conflict feature. The prototype implemented some strategies and tips as well as randomising role selection, presentation method and topic selections. Additional information such as scenarios, goals, constraints and information to both the client and leader or member were displayed. 
+For the medium-fidelity prototype, instead of using paper, Unity on the laptop was used to create the touchscreen functionality. The features that were functioning in this prototype was the topic, negotiate and conflict features. Changes made were to how the users navigated the prototype by allowing them to move from the first topic feature to the conflict feature rather than having to keep going back to home. The prototype implemented some strategies and tips as well as randomising role selection, presentation method and topic selections. Additional information such as scenarios, goals and constraints were provided to both the client and leader or member. 
 
 <img src="https://imgur.com/nQYHMGB.jpg" width="450" height="350">
 
@@ -29,6 +29,7 @@ For the high fidelity, the unity project was put onto an android phone to simula
 <img src="https://imgur.com/HIXmAFc.jpg" width="450" height="350">
 
 # User Evaluations and Feedback
+Two types of user testing were conducted with Stem University students. Two Science students participated in a think-aloud user test where they completed tasks relating to pitching, negotiating and dealing with conflict. They then answered questions to clarify further and gain feedback about what could be improved. The main feedback gained was to add more techniques and tips to help guide students, especially with how to behave. Both could see the benefit of doing this task and practising them before having to do it in a more formal setting, despite some awkwardness. Other issues related to navigation and how to use the dials. The next user test was done with four Information Technology and Software engineering students who completed tasks and provided feedback. The main feedback was about improving navigation flow between features and making the process fairer by giving users less choice and more collaboration opportunities such as coming up with a response to the topic chosen. Low and Medium fidelity prototype was used for these user testing.
 
 
 # Social and Mobile
