@@ -55,7 +55,7 @@ SPYA is a game that aims to help target groups learning vocabulary more sociable
 * Make vocabulary acquisition easier by the association with gaming
 * Encourage self-disclosure to reduce social isolation
 * image support to understand the word more effectively
-* thesaurus design considers Consider the distribution of words in metacognition
+* thesaurus design considers balancing the part of speech
 
 # how to play it (brief steps)
 
