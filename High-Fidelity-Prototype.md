@@ -67,6 +67,8 @@ Only one participant of the testing session tested the prototype in-person; the 
 - Participants of this evaluation mentioned the way that they are not able to write down/record the question while they are constructing it
     - They indicated that this caused the game to be more difficult, but that they enjoyed this challenge.
     - After the purpose of the application (the goal of developing soft skills) was revealed, they also acknowledged the fact that this aspect of the core interaction plays a major role in facilitating a greater degree of communication, as users can't simply write down each part of the question and construct it individually.
+- When one user was more knowledgeable than their teammates on the subject of one of the questions, that user took on more of a leadership role, but still did not dominate the discussion as they did not have all of the information
+    - This demonstrates how the system requires users to contribute relatively equally
 
 ### Remote vs. In-Person
 - The participants' experiences of using the application remotely were not dissimilar from those of the collocated participants
