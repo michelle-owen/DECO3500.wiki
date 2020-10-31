@@ -35,7 +35,7 @@ Show the sketch and explain the concept to 3 undergraduates with 2 graduates. An
 
 4. Most international show interest in job hunting, while they feel, the English capacity should start earlier other than instant assistance.
 
-5.Some of them suggest social events to offer opportunities to get them to practice and expand their social life, enriching their intercultural communication. Because it might be good for two international students speaking different language get together. At the same time, they have to speak English to get understood by each other, which will cause less pressure in front of native speakers.
+5. Some of them suggest social events to offer opportunities to get them to practice and expand their social life, enriching their intercultural communication. Because it might be good for two international students speaking different language get together. At the same time, they have to speak English to get understood by each other, which will cause less pressure in front of native speakers.
 
 # Analysis & reflection
 
