@@ -91,3 +91,35 @@ So to improve the experience of the game, followings are updated.
 ## Prototype
 
 https://moonerr.github.io/SPYA/
+
+## User Evaluation
+
+### purpose & approach
+
+As the previous test was to give support for the design decision on playability, this evaluation will get more feedback on the other four aspects of user experience from different types of users. 
+
+Six participants took part in the testing. They are three international students who spent working holidays in Australia(SOVH), two science students (SS)(speaks mandarine), and one engineer student(ES). They went through the design and played at least two rounds of SPYA.
+
+As below, participants filled their answers in the table. The 11 questions covered usability, findability, accessibility, utility, credibility and desirability.
+ 
+![Testing approach](https://i.imgur.com/mEIyq1Y.png)
+ 
+### Data
+
+After got the raw data, I revered the answers of question 1,3,6,7 as they are asked from the negative aspect.
+
+![analised data](https://i.imgur.com/dWkB2IK.png)
+
+![diagram](https://i.imgur.com/nUWG4Ht.png)
+
+From the diagram, Findability, utility and desirability 2 got the highest rates among others. Most of the participants find the functions of the game are easy to find as there are not too many. And they found SPYA was able to help improve their English. They also feel it is great to play it when you wanted to do some ice-breaking in the first group/ team meeting. The three SOVHs admitted that as being a game, its purpose is to learn which are not actually covering their current needs. But SPYA might help when they wanted to relax but do not want to waste their time on some pointless casual games; they might turn to SPYA if they are hitting some English exams at the time. Or it is still causing some pressures on them as they admitted that they are 'very bad' at English. When they meet some high-levelled players, they might feel anxious about making meaningful sentences or catching the meaning from others. But they feel happy to recommend to their sisters and brothers who are Learning English.
+
+Opposite, two SSs found it is fun and meaningful to play SPYA as they really wanted to improve, but there's little chance to make it. SPYA will make them listen more carefully of what other people are saying as they wanted to figure out who is the SPY.
+
+Another interesting but vital finding is that most of the participants feel acceptable to open their microphone or even webcam. When asked about the risks they are taking, they looked unaware of what kind of risks would be. That might because SPYA is only a demo and its designer is right at the spot which looks creditable. It could not be seen until we did it remotely to simulate an authentic user scenario.
+
+### Justification & Reflection
+
+From the observation of the game, the level of English affected how they enjoy the game. The players have a high level of proficiency will make a sentence with impressive narratives. They often made gaming as an approach to make jokes, tell a story or share their lives. For players of medium level, they are leaning towards the focus on how to win the game as winning is standing for the improvement. Players with low proficiency would look a bit nervous than the other two types, but they admit that it's much less than speaking in real life.
+
+No matter how proficient the players are, there are always one of them forget to use 'beep' to replace the secret word. That could be an opportunity in online games with voice recognition technology that beep the word manually or automatically.
